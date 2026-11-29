@@ -283,7 +283,7 @@ p{margin:0}
 .ftr .legal a{color:var(--muted)}
 .ftr .legal-r{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
 .ftr .legal-r span[aria-hidden]{color:#C9C0BC}
-.ftr .legal a.credit{color:var(--charcoal);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.ftr .legal a.credit{padding-inline:3px;margin-inline:-3px;color:var(--charcoal);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 
 /* Reveal on scroll (only applied to items below the fold at load) */
 .rv{transition:opacity .8s var(--ease), transform .8s var(--ease);transition-delay:var(--d,0s)}
@@ -314,8 +314,8 @@ p{margin:0}
   .mnav .sub{padding-block:4px;border-bottom:1px solid var(--line)}
   .mnav .pill{margin-top:24px;justify-content:center;width:100%;color:var(--white);border:0;font-size:19px}
   .hero{padding-top:64px}
-  .hero h1 .dot{display:none}
   .hero h1 .w{display:block}
+  .hero h1 .dot{display:none}
   .hero .intro{font-size:17px}
   .hero-ctas{flex-direction:column;gap:12px}
   .stage{margin-top:44px}
@@ -371,6 +371,42 @@ p{margin:0}
   *,*::before,*::after{transition-duration:.01ms !important;animation:none !important;transition-delay:0s !important}
   .rv.pre,.load .hero h1 .w,.load .hero .intro,.load .hero-ctas{opacity:1;transform:none}
   .vid{transform:none !important}
+}
+
+/* Mobile fixes */
+.burger path{transition:transform .25s ease;transform-box:view-box;transform-origin:11px 11px}
+.burger[aria-expanded="true"] .b1{transform:rotate(45deg) translateY(4px)}
+.burger[aria-expanded="true"] .b2{transform:rotate(-45deg) translateY(-4px)}
+body:has(.mnav.open) .vbadge{opacity:0;pointer-events:none}
+@media (max-width:1023px){
+  /* the blur made the header a box that trapped the fixed menu inside it */
+  .hdr{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--white)}
+  .venn text{font-size:16px}
+}
+.badges{flex-wrap:wrap}
+@media (max-width:1023px){
+  .tabs-wrap{justify-content:center}
+  .tabs{flex-wrap:wrap;justify-content:center;gap:6px;border-radius:24px;overflow:visible;margin-inline:20px;max-width:none}
+  .tab-ind{display:none}
+  .tab{min-height:40px;padding:0 16px;transition:color .2s, background .2s}
+  .tab[aria-selected="true"]{background:var(--coral-deep);box-shadow:0 6px 16px -6px rgba(199,62,60,.6)}
+}
+@media (max-width:1023px){
+  .ftr .col{gap:2px}
+  .ftr .col a{display:inline-flex;align-items:center;min-height:32px}
+  .ftr .legal a{display:inline-flex;align-items:center;min-height:32px}
+}
+@media (max-width:480px){
+  .track{grid-template-columns:1fr;gap:12px}
+  .track::before,.track::after{left:9px;right:auto;top:10px;bottom:10px;width:2px;height:auto}
+  .track::after{transform-origin:top}
+  .js .b:not(.in) .track::after{transform:scaleY(0)}
+  .track li{flex-direction:row;text-align:left;gap:12px;font-size:13px}
+  .venn text{font-size:17px}
+  .venn .tm{font-size:21px}
+  .net .cap{display:none}
+  .net text{font-size:16px}
+  .stp-foot{flex-direction:column}
 }
 </style>
 </head>
@@ -885,6 +921,7 @@ p{margin:0}
 })();
 </script>
 <a class="vbadge" href="../" aria-label="Version V2. See all versions">V2 · All versions</a>
-<style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}</style>
+<style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}.vbadge{transition:transform .3s ease,opacity .3s ease}.vbadge.vb-hide{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}@media (max-width:767px){.vbadge{font-size:12px;padding:6px 11px}}</style>
+<script>(function(){var b=document.querySelector(".vbadge");if(!b)return;var y=window.scrollY,t=false;window.addEventListener("scroll",function(){if(t)return;t=true;requestAnimationFrame(function(){var n=window.scrollY,end=window.innerHeight+n>=document.documentElement.scrollHeight-120;b.classList.toggle("vb-hide",(n>y+2&&n>120)||end);if(Math.abs(n-y)>2)y=n;t=false;});},{passive:true});})();</script>
 </body>
 </html>
