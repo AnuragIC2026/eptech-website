@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EPTECH homepage V1</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/logo.png">
+<meta name="description" content="EPTECH works with energy distributors and suppliers to understand the challenges they face and provide specialist insights and software shaped around their needs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap">
+<style>
+/* Layout: 1200px column on a faint dashed 4-column guide grid (Stripe-style); sections 128px apart; one full-bleed photo band.
+   Single light theme, committed to the client's approved EPTECH palette. */
+:root{
+  color-scheme: light;
+  --coral:#FB6664; --coral-deep:#C73E3C; --coral-deeper:#A93331;
+  --charcoal:#2C2826; --body:#4E4745; --muted:#6B625F;
+  --grey:#F5F3F2; --pink:#FBE9E7; --ink:#0D0C0C; --paper:#F2EEEC; --white:#FFFFFF;
+  --line:#EFEBE8; --guide:#ECE6E3;
+  --f-head:'Crimson Pro', Georgia, 'Times New Roman', serif;
+  --f-body:'Albert Sans', 'Helvetica Neue', Arial, sans-serif;
+  --w:1200px; --gap-sec:128px; --gut:max(20px, calc((100% - var(--w)) / 2));
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--charcoal);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--white)}
+img,video{max-width:100%;display:block}
+a{color:var(--coral-deep);text-decoration:none}
+h1,h2,h3{font-family:var(--f-head);font-weight:400;margin:0;text-wrap:balance;color:var(--charcoal)}
+p{margin:0}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:calc(var(--w) + 2*max(16px, env(safe-area-inset-left,0px)));margin-inline:auto;padding-left:max(20px, env(safe-area-inset-left,0px));padding-right:max(20px, env(safe-area-inset-right,0px))}
+.label{font-family:var(--f-head);font-size:24px;line-height:1.15;color:var(--coral-deep)}
+.h2{font-size:48px;line-height:1.08;letter-spacing:-.01em}
+.intro{font-size:21px;line-height:1.5;color:var(--muted)}
+.link{font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.link .chev{transition:transform .25s var(--ease)}
+.link:hover{text-decoration:underline;text-underline-offset:4px}
+.link:hover .chev{transform:translateX(3px)}
+.pill{font-family:var(--f-head);font-size:19px;height:52px;padding:0 30px;border-radius:999px;display:inline-flex;align-items:center;gap:10px;background:var(--coral-deep);color:var(--white);transition:background .2s, transform .2s var(--ease), box-shadow .3s}
+.pill:hover{background:var(--coral-deeper);box-shadow:0 10px 24px -10px rgba(199,62,60,.6)}
+.pill:active{transform:translateY(1px)}
+.pill .arr{transition:transform .25s var(--ease)}
+.pill:hover .arr{transform:translateX(3px)}
+
+/* Guide lines */
+.page{position:relative;isolation:isolate}
+.guides{position:absolute;inset:0;z-index:-1;pointer-events:none;display:flex;justify-content:center}
+.guides div{width:var(--w);max-width:calc(100% - 40px);height:100%;display:grid;grid-template-columns:repeat(4,1fr)}
+.guides span{border-left:1px dashed var(--guide)}
+.guides span:last-child{border-right:1px dashed var(--guide)}
+
+/* Header */
+.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s, box-shadow .3s}
+.hdr.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(44,40,38,.35)}
+.hdr .wrap{height:64px;display:grid;grid-template-columns:200px 1fr 200px;align-items:center}
+.logo{height:36px;width:auto}
+.nav{display:flex;justify-content:center;align-items:center;gap:40px;font-size:15px}
+.nav>a,.dd>button{color:var(--body);font:inherit;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center;gap:6px;height:64px}
+.nav>a:hover,.dd>button:hover,.dd.open>button{color:var(--charcoal)}
+.dd{position:relative}
+.dd>button svg{transition:transform .25s var(--ease)}
+.dd.open>button svg{transform:rotate(180deg)}
+.dd-menu{position:absolute;top:calc(100% - 6px);left:50%;min-width:248px;padding:10px;background:var(--white);border-radius:16px;box-shadow:0 24px 48px -16px rgba(44,40,38,.22),0 0 0 1px rgba(44,40,38,.05);opacity:0;visibility:hidden;transform:translate(-50%,8px) scale(.97);transform-origin:top center;transition:opacity .2s, transform .25s var(--ease), visibility 0s .25s}
+.dd.open .dd-menu{opacity:1;visibility:visible;transform:translate(-50%,0) scale(1);transition:opacity .2s, transform .25s var(--ease), visibility 0s}
+.dd-menu a{display:flex;flex-direction:column;padding:10px 14px;border-radius:10px;color:var(--charcoal);font-weight:700;font-size:15px;line-height:1.35}
+.dd-menu a small{font-weight:400;color:var(--muted);font-size:13px}
+.dd-menu a:hover{background:var(--grey)}
+.hdr-cta{justify-self:end;height:38px;padding:0 20px;border-radius:999px;background:var(--charcoal);color:var(--white);font-family:var(--f-head);font-size:17px;display:inline-flex;align-items:center;transition:background .2s}
+.hdr-cta:hover{background:#000}
+.burger{display:none;justify-self:end;width:44px;height:44px;border:0;background:none;cursor:pointer;color:var(--charcoal);align-items:center;justify-content:center}
+.mnav{display:none}
+
+/* Hero */
+.hero{position:relative;padding-top:104px;text-align:center;background:radial-gradient(900px 420px at 50% 0%, rgba(251,102,100,.10), rgba(251,102,100,0) 70%)}
+.hero h1{font-size:clamp(38px,4.1vw,56px);line-height:1.08;letter-spacing:-.015em}
+.hero h1 .w{display:inline-block}
+.hero h1 .dot{color:var(--coral);padding:0 .18em}
+.hero .intro{max-width:740px;margin:22px auto 0}
+.hero-ctas{display:flex;align-items:center;justify-content:center;gap:28px;margin-top:34px;flex-wrap:wrap}
+.hero-ctas .link{font-size:17px}
+.stage{perspective:1600px;margin-top:64px}
+.vid{position:relative;border-radius:32px;overflow:hidden;background:var(--grey);aspect-ratio:1200/460;transform-origin:50% 0;box-shadow:0 40px 80px -48px rgba(44,40,38,.45),0 0 0 1px rgba(44,40,38,.04)}
+.vid video,.vid img{width:100%;height:100%;object-fit:cover}
+.vid-btn{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(44,40,38,.72);color:var(--white);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
+.vid-btn:hover{background:rgba(44,40,38,.9)}
+.vid-btn .i-play{display:none}.vid.paused .i-play{display:block}.vid.paused .i-pause{display:none}
+
+/* Systems strip */
+.systems{margin-top:56px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center;padding-block:22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.systems p{font-size:14px;color:var(--muted);max-width:220px;line-height:1.45;text-align:left}
+.systems ul{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.systems li{font-family:var(--f-head);font-size:24px;color:#A39A96;letter-spacing:.01em;transition:color .3s}
+.systems li:hover{color:var(--charcoal)}
+
+/* Section rhythm */
+.sec{padding-top:var(--gap-sec)}
+.sec-head{display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+
+/* Services */
+.svc-grid{margin-top:48px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.svc{position:relative;background:var(--grey);border-radius:24px;padding:40px 28px 28px;display:flex;flex-direction:column;gap:14px;color:var(--charcoal);overflow:hidden;transition:transform .35s var(--ease), box-shadow .35s}
+.svc::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--coral-deep);transform:scaleX(.18);transform-origin:left;transition:transform .5s var(--ease)}
+.svc:hover{transform:scale(1.012);box-shadow:0 30px 50px -36px rgba(44,40,38,.4)}
+.svc:hover::before{transform:scaleX(1)}
+.svc h3{font-size:26px;line-height:1.2}
+.svc p{font-size:16px;line-height:1.6;color:var(--body);flex:1}
+.svc .tags{display:flex;flex-wrap:wrap;gap:6px 14px;padding-top:16px;border-top:1px solid #E5DFDC;font-family:var(--f-head);font-size:17px;color:var(--muted)}
+.svc .link{min-height:0;color:var(--coral-deep)}
+.svc:hover .link{text-decoration:underline;text-underline-offset:4px}
+.svc:hover .chev{transform:translateX(3px)}
+
+/* Ways to work */
+.ways .sec-head{padding-inline:20px}
+.tabs-wrap{position:relative;margin-top:32px;display:flex;justify-content:center}
+.tabs{position:relative;display:flex;gap:8px;padding:6px;background:var(--pink);border-radius:999px;overflow-x:auto;scrollbar-width:none;max-width:calc(100% - 40px)}
+.tabs::-webkit-scrollbar{display:none}
+.tab-ind{position:absolute;top:6px;left:0;height:calc(100% - 12px);border-radius:999px;background:var(--coral-deep);box-shadow:0 6px 16px -6px rgba(199,62,60,.6);transition:transform .45s var(--ease), width .45s var(--ease);z-index:0}
+.tab{position:relative;z-index:1;flex-shrink:0;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:none;color:var(--coral-deep);font:700 15px/1 var(--f-body);white-space:nowrap;cursor:pointer;transition:color .3s}
+.tab[aria-selected="true"]{color:var(--white)}
+.panels{position:relative;margin-top:32px;height:620px;background:var(--ink);overflow:hidden}
+.panel{position:absolute;inset:0;visibility:hidden;opacity:0;transition:opacity .6s var(--ease), visibility 0s .6s}
+.panel.on{visibility:visible;opacity:1;transition:opacity .6s var(--ease), visibility 0s}
+.panel .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.07);transition:transform 1.6s var(--ease)}
+.panel.on .ph{transform:scale(1)}
+.panel .shade{position:absolute;inset:0;background:linear-gradient(0deg, rgba(13,12,12,.72) 0%, rgba(13,12,12,0) 50%),linear-gradient(90deg, rgba(13,12,12,.15) 0%, rgba(13,12,12,0) 36%, rgba(13,12,12,.76) 58%, rgba(13,12,12,.9) 100%)}
+.panel .in{position:relative;height:100%;display:grid;grid-template-columns:1fr 530px;gap:48px;align-items:end;padding-block:64px}
+.panel .ttl{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.panel h3{font-size:88px;line-height:.98;letter-spacing:-.02em;color:var(--white);max-width:600px}
+.panel .lm{color:var(--white);font-weight:700;display:inline-flex;align-items:center;gap:8px;min-height:44px;border-bottom:1px solid rgba(255,255,255,.4);transition:border-color .2s, gap .25s var(--ease)}
+.panel .lm:hover{border-color:var(--white);gap:12px}
+.panel .txt{align-self:center;display:flex;flex-direction:column;gap:16px;color:var(--paper);font-size:16px;line-height:1.65}
+.panel .feat{margin-top:8px;padding-top:18px;border-top:1px solid rgba(242,238,236,.22);display:flex;flex-direction:column;gap:10px}
+.panel .feat span{font-family:var(--f-head);font-size:20px;color:var(--coral)}
+.panel .feat div{display:flex;flex-wrap:wrap;gap:8px}
+.panel .feat a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(242,238,236,.32);color:var(--white);font-weight:700;font-size:14px;transition:background .2s, border-color .2s}
+.panel .feat a:hover{background:rgba(255,255,255,.1);border-color:var(--white)}
+.panel .ttl>*,.panel .txt>*{transform:translateY(16px);opacity:0;transition:transform .7s var(--ease), opacity .7s var(--ease)}
+.panel.on .ttl>*,.panel.on .txt>*{transform:none;opacity:1}
+.panel.on .ttl>*:nth-child(2){transition-delay:.08s}
+.panel.on .txt>*:nth-child(1){transition-delay:.12s}
+.panel.on .txt>*:nth-child(2){transition-delay:.18s}
+.panel.on .txt>*:nth-child(3){transition-delay:.24s}
+
+/* Insights */
+.ins-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.ins-grid{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.card{display:flex;flex-direction:column;gap:18px;color:var(--charcoal)}
+.card .img{border-radius:20px;overflow:hidden;aspect-ratio:3/2;background:var(--grey)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.card:hover img{transform:scale(1.05)}
+.card .kind{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--coral-deep)}
+.card h3{font-size:22px;line-height:1.3}
+.card:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+
+/* About */
+.about{position:relative;margin-top:var(--gap-sec);padding:72px;border-radius:32px;background:linear-gradient(135deg,#F5F3F2 0%,#F8EDEB 60%,#FBE9E7 100%);display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;overflow:hidden}
+.about::after{content:"";position:absolute;width:520px;height:520px;left:var(--mx,70%);top:var(--my,30%);transform:translate(-50%,-50%);background:radial-gradient(closest-side, rgba(251,102,100,.16), rgba(251,102,100,0));pointer-events:none;transition:left .6s var(--ease), top .6s var(--ease)}
+.about>*{position:relative;z-index:1}
+.about .l{display:flex;flex-direction:column;gap:14px}
+.about .r{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.about .r p{font-size:18px;line-height:1.65;color:var(--body)}
+.yrs{display:flex;align-items:baseline;gap:14px;margin-top:20px}
+.yrs b{font-family:var(--f-head);font-weight:400;font-size:72px;line-height:1;color:var(--coral-deep);font-variant-numeric:tabular-nums}
+.yrs span{font-size:15px;color:var(--muted);max-width:180px;line-height:1.4}
+
+/* Contact */
+.contact{padding-block:var(--gap-sec);text-align:center;background:radial-gradient(800px 360px at 50% 100%, rgba(251,102,100,.10), rgba(251,102,100,0) 70%)}
+.contact h2{font-size:56px;line-height:1.06;letter-spacing:-.015em}
+.contact .intro{max-width:620px;margin:18px auto 0}
+.contact .pill{margin-top:30px}
+
+/* Footer */
+.ftr{background:var(--grey);padding-block:56px 40px;font-size:14px;color:var(--muted)}
+.ftr .top{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:40px}
+.ftr .brand{display:flex;flex-direction:column;gap:28px;align-items:flex-start}
+.ftr .brand img{mix-blend-mode:multiply}
+.badges{display:flex;align-items:center;gap:22px}
+.badges img{height:46px;width:auto;mix-blend-mode:multiply}
+.ftr .col{display:flex;flex-direction:column;gap:10px}
+.ftr .col b{color:var(--charcoal)}
+.ftr .col a{color:var(--muted)}
+.ftr .col a:hover{color:var(--charcoal);text-decoration:underline}
+.ftr .legal{margin-top:40px;padding-top:20px;border-top:1px solid #E0DAD6;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ftr .legal a{color:var(--muted)}
+
+/* Reveal on scroll (only applied to items below the fold at load) */
+.rv{transition:opacity .8s var(--ease), transform .8s var(--ease);transition-delay:var(--d,0s)}
+.rv.pre{opacity:0;transform:translateY(28px)}
+/* Hero load sequence */
+.load .hero h1 .w,.load .hero .intro,.load .hero-ctas{opacity:0;transform:translateY(18px)}
+.hero h1 .w,.hero .intro,.hero-ctas{transition:opacity .8s var(--ease), transform .8s var(--ease)}
+
+@media (max-width:1180px){
+  .nav{gap:26px}
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .panel .in{grid-template-columns:1fr 440px}
+  .panel h3{font-size:68px}
+  .about{padding:56px;gap:48px}
+}
+@media (max-width:1023px){
+  :root{--gap-sec:80px}
+  .hdr .wrap{height:56px;grid-template-columns:1fr auto}
+  .nav,.hdr-cta{display:none}
+  .burger{display:flex}
+  .mnav{display:block;position:fixed;top:calc(56px + env(safe-area-inset-top,0px));left:0;right:0;bottom:0;background:var(--white);padding:12px max(20px,env(safe-area-inset-right,0px)) calc(32px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s, transform .3s var(--ease), visibility 0s .3s}
+  .mnav.open{opacity:1;visibility:visible;transform:none;transition:opacity .25s, transform .3s var(--ease), visibility 0s}
+  .mnav a{display:flex;align-items:center;min-height:52px;font-size:20px;font-family:var(--f-head);color:var(--charcoal);border-bottom:1px solid var(--line)}
+  .mnav .sub a{font-family:var(--f-body);font-size:16px;min-height:44px;padding-left:18px;color:var(--body);border-bottom:0}
+  .mnav .mh{display:flex;align-items:center;min-height:52px;font-size:20px;font-family:var(--f-head);color:var(--charcoal)}
+  .mnav .sub{padding-block:4px;border-bottom:1px solid var(--line)}
+  .mnav .pill{margin-top:24px;justify-content:center;width:100%;color:var(--white);border:0;font-size:19px}
+  .hero{padding-top:64px}
+  .hero h1 .dot{display:none}
+  .hero h1 .w{display:block}
+  .hero .intro{font-size:17px}
+  .hero-ctas{flex-direction:column;gap:12px}
+  .stage{margin-top:44px}
+  .vid{border-radius:24px;aspect-ratio:4/3}
+  .systems{grid-template-columns:1fr;gap:14px;text-align:center}
+  .systems p{max-width:none;text-align:center}
+  .systems ul{justify-content:center;gap:10px 22px}
+  .systems li{font-size:20px}
+  .label{font-size:15px}
+  .h2{font-size:30px}
+  .intro{font-size:17px}
+  .svc h3{font-size:22px}
+  .tabs-wrap{justify-content:flex-start}
+  .tabs{margin-inline:20px;max-width:none}
+  .panels{height:auto;margin-top:24px}
+  .panel{position:relative;inset:auto;display:none}
+  .panel.on{display:block}
+  .panel .ph{position:relative;height:340px}
+  .panel .shade{background:linear-gradient(180deg, rgba(13,12,12,0) 180px, rgba(13,12,12,1) 340px)}
+  .panel .in{position:relative;margin-top:-90px;grid-template-columns:1fr;gap:20px;padding-block:0 48px}
+  .panel h3{font-size:44px}
+  .ins-grid{grid-template-columns:1fr 1fr;gap:28px}
+  .about{padding:40px 28px;grid-template-columns:1fr;gap:24px;border-radius:24px}
+  .yrs b{font-size:56px}
+  .contact h2{font-size:34px}
+  .ftr .top{grid-template-columns:1fr 1fr;gap:32px}
+  .ftr .brand{grid-column:1/-1}
+  .guides{display:none}
+}
+@media (max-width:767px){
+  .svc-grid,.ins-grid{grid-template-columns:1fr}
+  .about{margin-inline:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms !important;animation:none !important;transition-delay:0s !important}
+  .rv.pre,.load .hero h1 .w,.load .hero .intro,.load .hero-ctas{opacity:1;transform:none}
+  .vid{transform:none !important}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="guides" aria-hidden="true"><div><span></span><span></span><span></span><span></span></div></div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <img class="logo" src="assets/logo.png" alt="EPTECH: Data, People, Solutions" width="116" height="36">
+    <nav class="nav" aria-label="Main">
+      <a href="https://www.ep-techsolutions.com/">Home</a>
+      <div class="dd" data-dd="consult">
+        <button type="button" aria-expanded="false" aria-controls="dd-consult">Consultancy<svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>
+        <div class="dd-menu" id="dd-consult">
+          <a href="https://www.ep-techsolutions.com/services/#market">Market Entry<small>Licences, accreditation, testing</small></a>
+          <a href="https://www.ep-techsolutions.com/services/#regulatory">Regulatory Compliance<small>Codes, change and assurance</small></a>
+          <a href="https://www.ep-techsolutions.com/services/#digital">Digital Transformation<small>Systems, data and process</small></a>
+        </div>
+      </div>
+      <div class="dd" data-dd="solutions">
+        <button type="button" aria-expanded="false" aria-controls="dd-solutions" id="dd-solutions-btn">Solutions<svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>
+        <div class="dd-menu" id="dd-solutions">
+          <a href="https://www.ep-techsolutions.com/electricity-distributors/">Distribution<small>Software and services for IDNOs</small></a>
+          <a href="https://www.ep-techsolutions.com/industry-landscape/">Supply<small>The UK supply market landscape</small></a>
+        </div>
+      </div>
+      <a href="https://www.ep-techsolutions.com/insights/">Insights</a>
+      <a href="https://www.ep-techsolutions.com/about-us/">About</a>
+    </nav>
+    <a class="hdr-cta" href="https://www.ep-techsolutions.com/contact-us/">Contact</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="b1" d="M3 7h16"/><path class="b2" d="M3 15h16"/></svg>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile">
+    <a href="https://www.ep-techsolutions.com/">Home</a>
+    <a href="https://www.ep-techsolutions.com/services/">Consultancy</a>
+    <div class="sub">
+      <a href="https://www.ep-techsolutions.com/services/#market">Market Entry</a>
+      <a href="https://www.ep-techsolutions.com/services/#regulatory">Regulatory Compliance</a>
+      <a href="https://www.ep-techsolutions.com/services/#digital">Digital Transformation</a>
+    </div>
+    <span class="mh">Solutions</span>
+    <div class="sub">
+      <a href="https://www.ep-techsolutions.com/electricity-distributors/">Distribution</a>
+      <a href="https://www.ep-techsolutions.com/industry-landscape/">Supply</a>
+    </div>
+    <a href="https://www.ep-techsolutions.com/insights/">Insights</a>
+    <a href="https://www.ep-techsolutions.com/about-us/">About</a>
+    <a class="pill" href="https://www.ep-techsolutions.com/contact-us/">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <h1 id="h1"><span class="w">Expert Advice</span><span class="dot w" aria-hidden="true">·</span><span class="w">Practical Software</span><span class="dot w" aria-hidden="true">·</span><span class="w">Tailored Solutions</span></h1>
+      <p class="intro">We work with energy distributors and suppliers to understand the challenges they face and provide specialist insights and software shaped around their needs.</p>
+      <div class="hero-ctas">
+        <a class="pill" href="https://www.ep-techsolutions.com/contact-us/">Talk to a Consultant <span class="arr" aria-hidden="true">→</span></a>
+        <a class="link" href="#solutions" id="explore">Explore Our Solutions <span class="chev" aria-hidden="true">›</span></a>
+      </div>
+      <div class="stage">
+        <div class="vid" id="vid">
+          <video id="hero-video" muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-label="Animation: a 3D data map of the UK, with activity rising across the network and data arcing between hubs">
+            <source src="assets/hero.mp4" type="video/mp4">
+          </video>
+          <button class="vid-btn" type="button" id="vid-btn" aria-label="Pause animation">
+            <svg class="i-pause" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg>
+            <svg class="i-play" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="systems rv">
+        <p>Working with the industry systems behind the UK energy market</p>
+        <ul aria-label="Industry systems">
+          <li>MHHS</li><li>DCC</li><li>DIP</li><li>DTN</li><li>CSS</li><li>Elexon</li><li>REC</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="label">Our Services</div>
+        <h2 class="h2" id="svc-h">Your challenges shape our approach.</h2>
+      </div>
+      <div class="svc-grid">
+        <a class="svc rv" style="--d:0s" href="https://www.ep-techsolutions.com/services/">
+          <h3>Consultancy</h3>
+          <p>Drawing on extensive experience in the energy sector, EPTECH delivers expert advice and practical solutions to complex industry challenges. Combined with our software capabilities, we offer a complete service tailored to our clients' needs.</p>
+          <div class="tags"><span>Regulation</span><span>Operations</span><span>Digital</span></div>
+          <span class="link">Learn More <span class="chev" aria-hidden="true">›</span></span>
+        </a>
+        <a class="svc rv" style="--d:.08s" href="https://www.ep-techsolutions.com/services/#market">
+          <h3>Market Entry</h3>
+          <p>Having successfully guided IDNOs through market entry, EPTECH has proven expertise in both legacy arrangements and MWHHS requirements. We manage the entire process, from licence applications and financial modelling to industry accreditation, testing and implementation.</p>
+          <div class="tags"><span>Licensing</span><span>Accreditation</span><span>Testing</span></div>
+          <span class="link">Learn More <span class="chev" aria-hidden="true">›</span></span>
+        </a>
+        <a class="svc rv" style="--d:.16s" href="https://www.ep-techsolutions.com/electricity-distributors/">
+          <h3>IDNO Software</h3>
+          <p>Our integrated software supports the systems and processes required to operate as an IDNO in the UK electricity market. Alongside our managed services, we can handle key day-to-day activities, allowing IDNOs to concentrate on developing and managing their networks.</p>
+          <div class="tags"><span>EMIT</span><span>Unity</span><span>Infinity</span><span>Mars</span></div>
+          <span class="link">Learn More <span class="chev" aria-hidden="true">›</span></span>
+        </a>
+        <a class="svc rv" style="--d:.24s" href="https://www.ep-techsolutions.com/business-opportunities/">
+          <h3>Supplier Software</h3>
+          <p>From customer switching and registration to metering data and settlement interactions, EPTECH helps electricity suppliers manage essential industry processes. Our supplier software supports day-to-day operations, allowing suppliers to concentrate on delivering better customer experiences and developing new tariffs and services.</p>
+          <div class="tags"><span>SSI</span><span>DCC Adapter</span></div>
+          <span class="link">Learn More <span class="chev" aria-hidden="true">›</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ways" id="solutions" aria-labelledby="ways-h">
+    <div class="sec-head rv"><h2 class="h2" id="ways-h">Ways to Work With Us</h2></div>
+    <div class="tabs-wrap rv">
+      <div class="tabs" role="tablist" aria-label="Ways to Work With Us" id="tabs">
+        <span class="tab-ind" id="tab-ind" aria-hidden="true"></span>
+        <button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true">Electricity Distributors</button>
+        <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Suppliers</button>
+        <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Private Networks</button>
+        <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Water Networks</button>
+        <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">EV Charging</button>
+        <button class="tab" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Community Energy</button>
+      </div>
+    </div>
+    <div class="panels rv">
+      <div class="panel on" role="tabpanel" id="p0" aria-labelledby="t0">
+        <img class="ph" src="assets/ways-distributors.jpg" alt="Electricity substation at night">
+        <div class="shade"></div>
+        <div class="in wrap">
+          <div class="ttl"><h3>Electricity Distributors</h3><a class="lm" href="https://www.ep-techsolutions.com/electricity-distributors/">Learn More <span aria-hidden="true">→</span></a></div>
+          <div class="txt">
+            <p>EPTECH provides core software and services needed for Independent Distribution Network Operators (IDNOs) to operate in the UK electricity market. Our software supports integration with UK electricity industry central systems through our regulatory interface and connectivity services, we also provide a comprehensive BPO service where our team takes over the day-to-day activities of running an IDNO.</p>
+            <p>We have worked with established IDNOs and new entrants on various projects including helping with market entry, regulatory compliance and operational efficiency.</p>
+            <div class="feat"><span>Featured Solutions</span><div>
+              <a href="https://www.ep-techsolutions.com/contact-us/">Mars ›</a>
+              <a href="https://www.ep-techsolutions.com/electricity-distributors/#emit">EMIT ›</a>
+              <a href="https://www.ep-techsolutions.com/electricity-distributors/#unity">Unity ›</a>
+              <a href="https://www.ep-techsolutions.com/electricity-distributors/#infinity">Infinity ›</a>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+        <img class="ph" src="assets/ways-suppliers.jpg" alt="Row of electricity meters" loading="lazy">
+        <div class="shade"></div>
+        <div class="in wrap">
+          <div class="ttl"><h3>Suppliers</h3><a class="lm" href="https://www.ep-techsolutions.com/industry-landscape/">Learn More <span aria-hidden="true">→</span></a></div>
+          <div class="txt">
+            <p>EPTECH provides all the systems needed by UK electricity and gas suppliers for meter point management, dataflow orchestration and central systems connectivity. Our pricing and risk management solutions can help bring speed and scale to your pricing and billing operations.</p>
+            <div class="feat"><span>Featured Solutions</span><div>
+              <a href="https://www.ep-techsolutions.com/contact-us/">SSI ›</a>
+              <a href="https://www.ep-techsolutions.com/contact-us/">DCC Adapter ›</a>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
+        <img class="ph" src="assets/ways-private.jpg" alt="Modern business park" loading="lazy">
+        <div class="shade"></div>
+        <div class="in wrap">
+          <div class="ttl"><h3>Private Networks</h3><a class="lm" href="https://www.ep-techsolutions.com/business-opportunities/">Learn More <span aria-hidden="true">→</span></a></div>
+          <div class="txt">
+            <p>EPTECH’s integrated software solutions can help private network operators efficiently manage network operations and billing in one unified platform. Multi-utility billing from electricity, water, gas, domestic and commercials, metering and sub-metering are all managed through one single unified platform.</p>
+            <div class="feat"><span>Featured Solutions</span><div><a href="https://www.ep-techsolutions.com/contact-us/">Cortex ›</a></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
+        <img class="ph" src="assets/ways-water.jpg" alt="Water treatment works" loading="lazy">
+        <div class="shade"></div>
+        <div class="in wrap">
+          <div class="ttl"><h3>Water Networks</h3><a class="lm" href="https://www.ep-techsolutions.com/business-opportunities/">Learn More <span aria-hidden="true">→</span></a></div>
+          <div class="txt">
+            <p>Cortex is a multi-utility platform that helps utility companies embrace a digital-first future. Scalable and highly automated, it streamlines customer relationship management, billing, payments and debt recovery—supporting utilities operate more efficiently and deliver better customer experiences.</p>
+            <div class="feat"><span>Featured Solutions</span><div><a href="https://www.ep-techsolutions.com/contact-us/">Cortex ›</a></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4">
+        <img class="ph" src="assets/ways-ev.jpg" alt="Electric vehicle charging point" loading="lazy" style="object-position:30% center">
+        <div class="shade"></div>
+        <div class="in wrap">
+          <div class="ttl"><h3>EV Charging</h3><a class="lm" href="https://www.ep-techsolutions.com/business-opportunities/">Learn More <span aria-hidden="true">→</span></a></div>
+          <div class="txt">
+            <p>Smart charging depends on more than the charge point. Metering, tariffs, customer consent and data exchange with suppliers and networks all play a part. EPTECH helps charge point operators and energy businesses understand the market arrangements behind their propositions, so they can turn flexible demand into value for their customers.</p>
+          </div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5">
+        <img class="ph" src="assets/ways-community.jpg" alt="Solar farm" loading="lazy">
+        <div class="shade"></div>
+        <div class="in wrap">
+          <div class="ttl"><h3>Community Energy</h3><a class="lm" href="https://www.ep-techsolutions.com/business-opportunities/">Learn More <span aria-hidden="true">→</span></a></div>
+          <div class="txt">
+            <p>Community groups are finding new ways for local people to generate, share and benefit from clean energy. EPTECH helps community schemes understand the supply, metering and settlement arrangements their projects depend on, and work with the right partners to bring them to life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="insights" aria-labelledby="ins-h">
+    <div class="wrap">
+      <div class="ins-head rv"><h2 class="h2" id="ins-h">Insights</h2><a class="link" href="https://www.ep-techsolutions.com/insights/">View All <span class="chev" aria-hidden="true">›</span></a></div>
+      <div class="ins-grid">
+        <a class="card rv" style="--d:0s" href="https://www.ep-techsolutions.com/understanding-the-role-of-idnos-in-the-uk-electricity-market/">
+          <div class="img"><img src="assets/insight-idnos.jpg" alt="City street at night with light trails" loading="lazy"></div>
+          <span class="kind">Distribution</span>
+          <h3>Understanding the Role of IDNOs in the UK Electricity Market</h3>
+        </a>
+        <a class="card rv" style="--d:.08s" href="https://www.ep-techsolutions.com/navigating-central-market-systems-a-secure-communication-guide-for-idnos/">
+          <div class="img"><img src="assets/insight-cms.jpg" alt="Electricity pylons against a dusk sky" loading="lazy"></div>
+          <span class="kind">Connectivity</span>
+          <h3>Navigating Central Market Systems: A Secure Communication Guide for IDNOs</h3>
+        </a>
+        <a class="card rv" style="--d:.16s" href="https://www.ep-techsolutions.com/mhhs-milestones-aug-sept-are-you-ready/">
+          <div class="img"><img src="assets/insight-mhhs.jpg" alt="Rowing crew seen from above on dark water" loading="lazy"></div>
+          <span class="kind">MHHS</span>
+          <h3>MHHS Milestones Aug – Sept. Are you ready?</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="about rv" id="about" aria-labelledby="about-h">
+      <div class="l">
+        <div class="label">About</div>
+        <h2 class="h2" id="about-h">Built on experience. Focused on your future.</h2>
+        <div class="yrs"><b id="yrs" data-to="20">20+</b><span>years of UK energy industry experience</span></div>
+      </div>
+      <div class="r">
+        <p>Founded by energy specialists with over two decades of industry experience, EPTECH brings together market knowledge and software proficiency. We work in partnership with energy and utility organisations to solve complex challenges, improve operations and support a more sustainable future.</p>
+        <a class="link" href="https://www.ep-techsolutions.com/about-us/">About EPTECH <span class="chev" aria-hidden="true">›</span></a>
+      </div>
+    </section>
+  </div>
+
+  <section class="contact" id="contact" aria-labelledby="ct-h">
+    <div class="wrap rv">
+      <h2 id="ct-h">Start with a conversation.</h2>
+      <p class="intro">Tell us what you are working on and a consultant will arrange a first meeting.</p>
+      <a class="pill" href="https://www.ep-techsolutions.com/contact-us/">Contact Us <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <img src="assets/logo.png" alt="EPTECH: Data, People, Solutions" height="40" width="129" style="height:40px;width:auto">
+        <div class="badges" aria-label="Certifications and memberships">
+          <img src="assets/badge-iso.png" alt="ISO/IEC 27001:2022 certification mark, Peers Quality Assurance, UKAS Management Systems 9940" loading="lazy">
+          <img src="assets/badge-cyber.png" alt="Cyber Essentials Certified" loading="lazy">
+          <img src="assets/badge-cee.png" alt="Community Energy England: I'm a member" loading="lazy">
+        </div>
+      </div>
+      <div class="col"><b>Consultancy</b>
+        <a href="https://www.ep-techsolutions.com/services/#market">Market Entry</a>
+        <a href="https://www.ep-techsolutions.com/services/#regulatory">Regulatory Compliance</a>
+        <a href="https://www.ep-techsolutions.com/services/#digital">Digital Transformation</a>
+      </div>
+      <div class="col"><b>Solutions</b>
+        <a href="https://www.ep-techsolutions.com/electricity-distributors/">Distribution</a>
+        <a href="https://www.ep-techsolutions.com/industry-landscape/">Supply</a>
+      </div>
+      <div class="col"><b>Company</b>
+        <a href="https://www.ep-techsolutions.com/about-us/">About</a>
+        <a href="https://www.ep-techsolutions.com/insights/">Insights</a>
+        <a href="https://www.ep-techsolutions.com/contact-us/">Contact</a>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 EPTECH | All Rights Reserved</span><a href="https://www.ep-techsolutions.com/privacy-notice/">Privacy</a></div>
+  </div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* Hero load sequence */
+  if(!reduce){
+    root.classList.add('load');
+    var ws = document.querySelectorAll('.hero h1 .w');
+    ws.forEach(function(w,i){ w.style.transitionDelay = (i*0.07)+'s'; });
+    document.querySelector('.hero .intro').style.transitionDelay = '.32s';
+    document.querySelector('.hero-ctas').style.transitionDelay = '.42s';
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ root.classList.remove('load'); }); });
+  }
+
+  /* Reveal on scroll: only for items below the fold at load */
+  var rvs = document.querySelectorAll('.rv');
+  if(!reduce && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.remove('pre'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px'});
+    var vh = window.innerHeight;
+    rvs.forEach(function(el){
+      if(el.getBoundingClientRect().top > vh*0.92){ el.classList.add('pre'); io.observe(el); }
+    });
+  }
+
+  /* Sticky header shadow + hero video tilt */
+  var hdr = document.getElementById('hdr');
+  var vid = document.getElementById('vid');
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY;
+    hdr.classList.toggle('scrolled', y > 8);
+    if(!reduce && window.innerWidth > 1023){
+      var r = vid.getBoundingClientRect();
+      var p = Math.min(Math.max((window.innerHeight - r.top) / (window.innerHeight*0.9), 0), 1);
+      vid.style.transform = 'rotateX(' + ((1-p)*14).toFixed(2) + 'deg) scale(' + (0.94 + p*0.06).toFixed(3) + ')';
+    } else { vid.style.transform = ''; }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* Hero video */
+  var v = document.getElementById('hero-video'), vb = document.getElementById('vid-btn');
+  function setPlaying(on){
+    vid.classList.toggle('paused', !on);
+    vb.setAttribute('aria-label', on ? 'Pause animation' : 'Play animation');
+  }
+  if(reduce){ setPlaying(false); }
+  else { var pr = v.play(); if(pr && pr.catch) pr.catch(function(){ setPlaying(false); }); setPlaying(true); }
+  vb.addEventListener('click', function(){
+    if(v.paused){ v.play(); setPlaying(true); } else { v.pause(); setPlaying(false); }
+  });
+
+  /* Dropdowns: hover, focus, click; Escape and outside click close */
+  var dds = document.querySelectorAll('.dd');
+  function closeAll(except){ dds.forEach(function(d){ if(d!==except){ d.classList.remove('open'); d.querySelector('button').setAttribute('aria-expanded','false'); } }); }
+  function openDD(d){ closeAll(d); d.classList.add('open'); d.querySelector('button').setAttribute('aria-expanded','true'); }
+  dds.forEach(function(d){
+    var t;
+    d.addEventListener('mouseenter', function(){ clearTimeout(t); openDD(d); });
+    d.addEventListener('mouseleave', function(){ t = setTimeout(function(){ closeAll(); }, 140); });
+    d.addEventListener('focusin', function(){ openDD(d); });
+    d.addEventListener('focusout', function(e){ if(!d.contains(e.relatedTarget)) closeAll(); });
+    d.querySelector('button').addEventListener('click', function(){ d.classList.contains('open') ? closeAll() : openDD(d); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape'){ var o=document.querySelector('.dd.open'); closeAll(); if(o) o.querySelector('button').focus(); closeMenu(); } });
+  document.addEventListener('click', function(e){ if(!e.target.closest('.dd') && e.target.id!=='explore') closeAll(); });
+
+  /* Mobile menu */
+  var burger = document.querySelector('.burger'), mnav = document.getElementById('mnav');
+  function closeMenu(){ mnav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); burger.setAttribute('aria-label','Open menu'); document.body.style.overflow=''; }
+  function openMenu(){ mnav.classList.add('open'); burger.setAttribute('aria-expanded','true'); burger.setAttribute('aria-label','Close menu'); document.body.style.overflow='hidden'; }
+  burger.addEventListener('click', function(){ mnav.classList.contains('open') ? closeMenu() : openMenu(); });
+  mnav.addEventListener('click', function(e){ if(e.target.closest('a')) closeMenu(); });
+
+  /* Explore Our Solutions: opens the Solutions dropdown (menu on mobile) */
+  document.getElementById('explore').addEventListener('click', function(e){
+    e.preventDefault();
+    if(window.innerWidth <= 1023){ openMenu(); return; }
+    var d = document.querySelector('[data-dd="solutions"]');
+    window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+    openDD(d);
+    setTimeout(function(){ d.querySelector('.dd-menu a').focus({preventScroll:true}); }, reduce ? 0 : 350);
+  });
+
+  /* Tabs with sliding indicator */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var ind = document.getElementById('tab-ind'), tl = document.getElementById('tabs');
+  function placeInd(t){ ind.style.width = t.offsetWidth+'px'; ind.style.transform = 'translateX('+t.offsetLeft+'px)'; }
+  function select(i, focus){
+    tabs.forEach(function(t,j){
+      var on = i===j;
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById('p'+j).classList.toggle('on', on);
+    });
+    placeInd(tabs[i]);
+    var t = tabs[i];
+    var l = t.offsetLeft - 20, r = t.offsetLeft + t.offsetWidth + 20;
+    if(l < tl.scrollLeft || r > tl.scrollLeft + tl.clientWidth) tl.scrollTo({left: l, behavior: reduce ? 'auto' : 'smooth'});
+    if(focus) t.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click', function(){ select(i); });
+    t.addEventListener('keydown', function(e){
+      var n = null;
+      if(e.key==='ArrowRight') n = (i+1)%tabs.length;
+      if(e.key==='ArrowLeft') n = (i-1+tabs.length)%tabs.length;
+      if(e.key==='Home') n = 0; if(e.key==='End') n = tabs.length-1;
+      if(n!==null){ e.preventDefault(); select(n,true); }
+    });
+  });
+  placeInd(tabs[0]);
+  window.addEventListener('resize', function(){ placeInd(document.querySelector('.tab[aria-selected="true"]')); });
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ placeInd(document.querySelector('.tab[aria-selected="true"]')); });
+
+  /* About: glow follows the pointer; years counter */
+  var about = document.getElementById('about');
+  if(!reduce){
+    about.addEventListener('pointermove', function(e){
+      var r = about.getBoundingClientRect();
+      about.style.setProperty('--mx', (e.clientX - r.left)+'px');
+      about.style.setProperty('--my', (e.clientY - r.top)+'px');
+    });
+    var yrs = document.getElementById('yrs');
+    if('IntersectionObserver' in window){
+      var yo = new IntersectionObserver(function(es){
+        if(!es[0].isIntersecting) return; yo.disconnect();
+        var to = +yrs.dataset.to, s = performance.now();
+        (function step(n){ var p = Math.min((n-s)/1200,1), e = 1-Math.pow(1-p,3); yrs.textContent = Math.round(e*to)+'+'; if(p<1) requestAnimationFrame(step); })(s);
+      }, {threshold:.6});
+      yo.observe(yrs);
+    }
+  }
+})();
+</script>
+<a class="vbadge" href="../" aria-label="Version V1. See all versions">V1 · All versions</a>
+<style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}</style>
+</body>
+</html>

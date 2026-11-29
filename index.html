@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EPTECH website versions</title>
+<link rel="icon" href="v3/assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&family=Crimson+Pro:wght@400&display=swap">
+<style>
+:root{
+  --coral:#C73E3C; --charcoal:#2C2826; --body:#4E4745; --muted:#6B625F;
+  --line:#ECE6E3; --soft:#F7F4F3; --white:#fff;
+  --f-head:'Crimson Pro', Georgia, serif; --f-body:'Albert Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--charcoal);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:56px 20px 72px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+header img{height:34px;width:auto;display:block;margin-bottom:22px}
+h1{font:400 44px/1.1 var(--f-head);margin:0}
+header p{margin:8px 0 0;color:var(--muted);max-width:56ch}
+.latest{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;background:var(--coral);color:#fff;text-decoration:none;font:400 18px var(--f-head)}
+.latest:hover{background:#A93331}
+.list{list-style:none;margin:36px 0 0;padding:0;display:flex;flex-direction:column;gap:24px}
+.ver{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:32px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:20px}
+.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:8/5}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s ease}
+.shot:hover img{transform:scale(1.03)}
+.meta{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.tag{font-weight:700;font-size:12px;letter-spacing:.06em;padding:3px 10px;border-radius:999px;background:var(--charcoal);color:#fff}
+.tag.new{background:var(--coral)}
+.ver h2{font:400 30px/1.15 var(--f-head);margin:10px 0 8px}
+.ver p{margin:0;color:var(--body);max-width:62ch}
+.pages{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pages a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:700;font-size:14px}
+.pages a:first-child{background:var(--charcoal);border-color:var(--charcoal);color:#fff}
+.pages a:hover{border-color:var(--charcoal)}
+footer{margin-top:40px;color:var(--muted);font-size:14px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
+@media (max-width:760px){
+  .wrap{padding-top:36px}
+  h1{font-size:34px}
+  .ver{grid-template-columns:1fr;gap:18px;padding:14px}
+  .ver h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <img src="v3/assets/images/eptech-logo.png" alt="EPTECH">
+      <h1>Website versions</h1>
+      <p>Each version is saved on its own page and never changed afterwards. The newest is at the top.</p>
+    </div>
+    <a class="latest" href="v3/">Open the latest (V3) →</a>
+  </header>
+
+  <ol class="list" reversed>
+    <li class="ver">
+      <a class="shot" href="v3/"><img src="previews/v3.jpg" alt="V3 homepage, Our Services section"></a>
+      <div>
+        <div class="meta"><span class="tag new">V3 · LATEST</span><span>29 November 2026</span></div>
+        <h2>Full five-page site</h2>
+        <p>Home, For Distributors, Industry Landscape, Business Opportunities and Contact. Live map in the hero, fonts hosted with the site, five audiences in Ways to Work With Us and an Insights carousel. Every link now goes to a real page.</p>
+        <div class="pages">
+          <a href="v3/">Home</a>
+          <a href="v3/for-distributors/">For Distributors</a>
+          <a href="v3/industry-landscape/">Industry Landscape</a>
+          <a href="v3/business-opportunities/">Business Opportunities</a>
+          <a href="v3/contact/">Contact</a>
+        </div>
+      </div>
+    </li>
+    <li class="ver">
+      <a class="shot" href="v2/"><img src="previews/v2.jpg" alt="V2 homepage, Our Services section"></a>
+      <div>
+        <div class="meta"><span class="tag">V2</span><span>28 October 2026</span></div>
+        <h2>Homepage with reworked sections</h2>
+        <p>Our Services becomes a grid of mixed-size cards, each with a small animated diagram. Insights gets a featured article layout, About gets three proof points and Contact becomes a dark band with next steps.</p>
+        <div class="pages"><a href="v2/">Homepage</a></div>
+      </div>
+    </li>
+    <li class="ver">
+      <a class="shot" href="v1/"><img src="previews/v1.jpg" alt="V1 homepage, Our Services section"></a>
+      <div>
+        <div class="meta"><span class="tag">V1</span><span>28 October 2026</span></div>
+        <h2>First homepage concept</h2>
+        <p>Built on the client's V1.3 brief with Stripe-style motion: the map video hero, four service cards, tabbed Ways to Work With Us, three Insights cards, About and Contact.</p>
+        <div class="pages"><a href="v1/">Homepage</a></div>
+      </div>
+    </li>
+  </ol>
+
+  <footer>Preview site for review. It is hidden from search engines.</footer>
+</div>
+</body>
+</html>
