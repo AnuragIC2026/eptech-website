@@ -1553,6 +1553,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .footer-legal span[aria-hidden] { color: rgba(242, 238, 236, 0.3); }
 .footer-legal a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; }
 .footer-legal a:hover { color: var(--white); }
+.footer-legal a.credit-link { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
 @media (min-width: 768px) {
   .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -281,6 +281,9 @@ p{margin:0}
 .ftr .col a:hover{color:var(--charcoal);text-decoration:underline}
 .ftr .legal{margin-top:40px;padding-top:20px;border-top:1px solid #E0DAD6;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .ftr .legal a{color:var(--muted)}
+.ftr .legal-r{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.ftr .legal-r span[aria-hidden]{color:#C9C0BC}
+.ftr .legal a.credit{color:var(--charcoal);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 
 /* Reveal on scroll (only applied to items below the fold at load) */
 .rv{transition:opacity .8s var(--ease), transform .8s var(--ease);transition-delay:var(--d,0s)}
@@ -726,7 +729,7 @@ p{margin:0}
         <a href="https://www.ep-techsolutions.com/contact-us/">Contact</a>
       </div>
     </div>
-    <div class="legal"><span>© 2026 EPTECH | All Rights Reserved</span><a href="https://www.ep-techsolutions.com/privacy-notice/">Privacy</a></div>
+    <div class="legal"><span>© 2026 EPTECH | All Rights Reserved</span><span class="legal-r"><a href="https://www.ep-techsolutions.com/privacy-notice/">Privacy</a><span aria-hidden="true">|</span><span>Designed by <a class="credit" href="https://www.icsoln.com/" target="_blank" rel="noopener" aria-label="ICS (opens in a new tab)">ICS</a></span></span></div>
   </div>
 </footer>
 </div>

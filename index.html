@@ -39,7 +39,8 @@ header p{margin:8px 0 0;color:var(--muted);max-width:56ch}
 .pages a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:700;font-size:14px}
 .pages a:first-child{background:var(--charcoal);border-color:var(--charcoal);color:#fff}
 .pages a:hover{border-color:var(--charcoal)}
-footer{margin-top:40px;color:var(--muted);font-size:14px}
+footer{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:var(--muted);font-size:14px}
+footer .credit{color:var(--charcoal);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
 @media (max-width:760px){
   .wrap{padding-top:36px}
@@ -96,7 +97,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px}
     </li>
   </ol>
 
-  <footer>Preview site for review. It is hidden from search engines.</footer>
+  <footer><span>Preview site for review. It is hidden from search engines.</span><span>Designed by <a class="credit" href="https://www.icsoln.com/" target="_blank" rel="noopener" aria-label="ICS (opens in a new tab)">ICS</a></span></footer>
 </div>
 </body>
 </html>
