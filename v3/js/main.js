@@ -41,6 +41,7 @@
 
     item.addEventListener('mouseenter', function () {
       if (!desktopQuery.matches) return;
+      item.dataset.hover = '1';
       delete item.dataset.suppress;
       clearTimeout(closeTimers.get(item));
       closeAll(item);
@@ -48,6 +49,7 @@
     });
     item.addEventListener('mouseleave', function () {
       if (!desktopQuery.matches) return;
+      delete item.dataset.hover;
       closeTimers.set(item, setTimeout(function () { setOpen(item, false); }, 140));
     });
     item.addEventListener('focusin', function () {
@@ -61,6 +63,8 @@
     toggle.addEventListener('click', function (e) {
       e.preventDefault();
       delete item.dataset.suppress;
+      /* hovering already opened it, so a click while the pointer is over it keeps it open */
+      if (item.dataset.hover && item.classList.contains('is-open')) return;
       setOpen(item, !item.classList.contains('is-open'));
     });
   });

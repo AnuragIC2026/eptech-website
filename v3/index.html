@@ -64,9 +64,24 @@
       <nav class="primary-nav" aria-label="Main">
         <ul class="nav-list">
           <li class="nav-item"><a class="nav-link" href="./" aria-current="page">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="for-distributors/">For Distributors</a></li>
-          <li class="nav-item"><a class="nav-link" href="industry-landscape/">Industry Landscape</a></li>
-          <li class="nav-item"><a class="nav-link" href="business-opportunities/">Business Opportunities</a></li>
+          <li class="nav-item has-dropdown" data-dropdown="consultancy">
+            <a class="nav-link" href="https://ep-techsolutions.com/services/">Consultancy</a>
+            <button class="dd-toggle" type="button" aria-expanded="false" aria-controls="dd-consultancy"><span class="sr-only">Show the Consultancy menu</span><svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="dropdown" id="dd-consultancy">
+              <li><a href="https://ep-techsolutions.com/services/#market">Market Entry</a></li>
+              <li><a href="https://ep-techsolutions.com/services/#regulatory">Regulatory Compliance</a></li>
+              <li><a href="https://ep-techsolutions.com/services/#digital">Digital Transformation</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown" data-dropdown="solutions">
+            <button class="nav-link dd-toggle" type="button" aria-expanded="false" aria-controls="dd-solutions">Solutions <svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="dropdown" id="dd-solutions">
+              <li><a href="for-distributors/">Distribution</a></li>
+              <li><a href="industry-landscape/">Supply</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="https://ep-techsolutions.com/insights/">Insights</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://ep-techsolutions.com/about-us/">About</a></li>
         </ul>
       </nav>
 
@@ -82,9 +97,21 @@
       <nav class="m-nav" aria-label="Main (mobile)">
         <ul class="m-list">
           <li><a href="./" aria-current="page">Home</a></li>
-          <li><a href="for-distributors/">For Distributors</a></li>
-          <li><a href="industry-landscape/">Industry Landscape</a></li>
-          <li><a href="business-opportunities/">Business Opportunities</a></li>
+          <li class="m-group"><a href="https://ep-techsolutions.com/services/">Consultancy</a>
+            <ul>
+              <li><a href="https://ep-techsolutions.com/services/#market">Market Entry</a></li>
+              <li><a href="https://ep-techsolutions.com/services/#regulatory">Regulatory Compliance</a></li>
+              <li><a href="https://ep-techsolutions.com/services/#digital">Digital Transformation</a></li>
+            </ul>
+          </li>
+          <li class="m-group" id="m-solutions"><span class="m-heading">Solutions</span>
+            <ul>
+              <li><a href="for-distributors/">Distribution</a></li>
+              <li><a href="industry-landscape/">Supply</a></li>
+            </ul>
+          </li>
+          <li><a href="https://ep-techsolutions.com/insights/">Insights</a></li>
+          <li><a href="https://ep-techsolutions.com/about-us/">About</a></li>
         </ul>
         <a class="btn btn-primary m-cta" href="contact/">Contact</a>
       </nav>
@@ -102,7 +129,7 @@
         <p class="hero-intro" data-reveal="rise" data-delay="2">We work with energy distributors and suppliers to understand the challenges they face and provide specialist insights and software shaped around their needs.</p>
         <div class="hero-actions" data-reveal="rise" data-delay="3">
           <a class="btn btn-primary" href="contact/">Talk to a Consultant <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="link-chevron" href="#services"><span>Explore Our Solutions</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <button class="link-chevron" type="button" data-open-solutions aria-controls="dd-solutions"><span>Explore Our Solutions</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>
       </div>
 
@@ -471,7 +498,7 @@
   <script src="js/ways.js" defer></script>
   <script src="js/main.js" defer></script>
 <a class="vbadge" href="../" aria-label="Version V3. See all versions">V3 · All versions</a>
-<style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}.vbadge{transition:transform .3s ease,opacity .3s ease}.vbadge.vb-hide{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}@media (max-width:767px){.vbadge{font-size:12px;padding:6px 11px}}</style>
+<style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}.vbadge{transition:transform .3s ease,opacity .3s ease}.vbadge.vb-hide{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}@media (max-width:767px){.vbadge{font-size:12px;padding:6px 11px}}body:has(.mobile-menu:not([hidden])) .vbadge{opacity:0;pointer-events:none}</style>
 <script>(function(){var b=document.querySelector(".vbadge");if(!b)return;var y=window.scrollY,t=false;window.addEventListener("scroll",function(){if(t)return;t=true;requestAnimationFrame(function(){var n=window.scrollY,end=window.innerHeight+n>=document.documentElement.scrollHeight-120;b.classList.toggle("vb-hide",(n>y+2&&n>120)||end);if(Math.abs(n-y)>2)y=n;t=false;});},{passive:true});})();</script>
 </body>
 </html>
