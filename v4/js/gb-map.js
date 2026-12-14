@@ -39,6 +39,18 @@
   var LINE = '#E7E1DE';
   var FONT = '"Albert Sans", "Helvetica Neue", Arial, sans-serif';
   var SERIF = '"Crimson Pro", Georgia, serif';
+  var SERIF_W = '400', SERIF_K = 1;   /* weight and size factor of the big number */
+  /* Follow the font review panel (js/review.js): B is Albert Sans, C is Inter.
+     The size factor keeps the number as big to the eye as the Crimson Pro one. */
+  function readFonts() {
+    var f = document.documentElement.getAttribute('data-font');
+    FONT = f === 'c' ? '"Inter", "Helvetica Neue", Arial, sans-serif' : '"Albert Sans", "Helvetica Neue", Arial, sans-serif';
+    if (f === 'b') { SERIF = '"Albert Sans", Arial, sans-serif'; SERIF_W = '300'; SERIF_K = 0.84; }
+    else if (f === 'c') { SERIF = '"Inter", Arial, sans-serif'; SERIF_W = '300'; SERIF_K = 0.77; }
+    else { SERIF = '"Crimson Pro", Georgia, serif'; SERIF_W = '400'; SERIF_K = 1; }
+  }
+  readFonts();
+  document.addEventListener('eptech:typechange', readFonts);
 
   function rr(ctx, x, y, w, h, r) {
     ctx.beginPath();
@@ -202,7 +214,7 @@
       rr(ctx, x + w - p - pw, y + 26 * k - ph / 2, pw, ph, ph / 2); ctx.strokeStyle = LINE; ctx.lineWidth = 1; ctx.stroke();
       ctx.fillStyle = INK; ctx.fillText('EMIT', x + w - p - pw + 8 * k, y + 26.5 * k);
       smallCaps('Market messages', x + p, y + 54 * k);
-      ctx.font = '400 ' + Math.round(34 * k) + 'px ' + SERIF; ctx.fillStyle = INK;
+      ctx.font = SERIF_W + ' ' + Math.round(34 * k * SERIF_K) + 'px ' + SERIF; ctx.fillStyle = INK;
       ctx.fillText(count.toLocaleString('en-GB'), x + p, y + 84 * k);
       ctx.strokeStyle = LINE; ctx.beginPath(); ctx.moveTo(x + p, y + 108 * k); ctx.lineTo(x + w - p, y + 108 * k); ctx.stroke();
       ctx.font = '500 ' + Math.round(12 * k) + 'px ' + FONT; ctx.fillStyle = MUTED; ctx.fillText('Latest', x + p, y + 128 * k);

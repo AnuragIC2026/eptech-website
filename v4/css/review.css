@@ -1,0 +1,172 @@
+/* =========================================================
+   EPTECH website V4: font and spacing review.
+   A temporary panel so the client can compare options on the
+   real pages before one is chosen. js/review.js sets two
+   attributes on <html>:
+
+   data-font   a  current: Crimson Pro headings, Albert Sans text
+               b  Albert Sans for everything, light headings
+               c  Inter for everything, light headings
+   data-space  current  today's sizes and spacing
+               stripe   smaller headings, more room (measured on
+                        stripe.com, 14 Dec 2026)
+
+   The font options keep text at the same visual size as today
+   (font-size-adjust matches the height of the small letters),
+   so only the typeface changes. The spacing option is the one
+   that changes sizes and room.
+
+   Once the client has chosen: fold the winning values into
+   styles.css, then delete this file, js/review.js, the two
+   lines that load them in each V4 page, and (unless Inter wins)
+   assets/fonts/inter-var.woff2 and inter-OFL.txt.
+   ========================================================= */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Font B and C: the typefaces ---------- */
+html[data-font="b"] {
+  --font-display: "Albert Sans", "Helvetica Neue", Arial, sans-serif;
+  --display-adjust: 0.42;   /* Crimson Pro's small-letter height, so headings look as big as today */
+}
+html[data-font="c"] {
+  --font-display: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --display-adjust: 0.42;
+}
+html[data-font="c"] body { font-size-adjust: 0.5; }   /* Inter text as big as Albert Sans text, not bigger */
+
+/* With Stripe-style sizes the sans fonts are used at Stripe's own sizes */
+html[data-font="b"][data-space="stripe"],
+html[data-font="c"][data-space="stripe"] { --display-adjust: 0.5; }
+
+/* Headings and other large display text */
+html:is([data-font="b"], [data-font="c"]) :is(h1, h2, h3, .insight-title, .about-stat-value, .co2-steps div > b, .ways-names, .il-story p, .fd-soon b, .fd-quote blockquote, .fd-faq summary, .o1-btn, .m-list a, .m-heading, .m-overlap span) {
+  font-size-adjust: var(--display-adjust);
+}
+html:is([data-font="b"], [data-font="c"]) :is(h1, h2, h3, .insight-title, .about-stat-value, .co2-steps div > b, .ways-names, .il-story p, .fd-soon b, .fd-quote blockquote, .fd-faq summary, .o1-btn) {
+  font-weight: 300;
+}
+html:is([data-font="b"], [data-font="c"]) h3 { letter-spacing: -0.01em; }
+html:is([data-font="b"], [data-font="c"]) :is(.hero-title, .section-title, .contact-title, .co1-title, .co2-title, .ct-form-title, .fd-name, .o3-step h3, .ways-names) {
+  letter-spacing: -0.02em;
+}
+/* Buttons and text links read better a little heavier in a sans */
+html:is([data-font="b"], [data-font="c"]) :is(.btn, .link-chevron) { font-weight: 500; }
+
+/* ---------- Stripe-style sizes and spacing ----------
+   Phones, then tablets, then desktop. Values for a sans font
+   (B and C) come from stripe.com; Crimson Pro (A) is set a
+   little larger so it looks the same size. */
+html[data-space="stripe"] {
+  --fs-h1: 34px; --fs-h2: 24px; --fs-h3: 20px; --fs-intro: 18px; --fs-statement: 34px;
+  --section-pad: 56px; --space-block: 40px; --gutter: 16px;
+}
+html[data-space="stripe"][data-font="a"] { --fs-h1: 38px; --fs-h2: 28px; --fs-h3: 22px; --fs-statement: 40px; }
+@media (min-width: 768px) {
+  html[data-space="stripe"] {
+    --fs-h1: 40px; --fs-h2: 28px; --fs-h3: 22px; --fs-statement: 44px;
+    --section-pad: 72px; --space-block: 48px; --gutter: 32px;
+  }
+  html[data-space="stripe"][data-font="a"] { --fs-h1: 44px; --fs-h2: 32px; --fs-h3: 24px; --fs-statement: 50px; }
+}
+@media (min-width: 1024px) {
+  html[data-space="stripe"] {
+    --fs-h1: 48px; --fs-h2: 32px; --fs-h3: 24px; --fs-intro: 18px; --fs-statement: 56px;
+    --section-pad: 96px; --space-block: 64px;
+  }
+  html[data-space="stripe"][data-font="a"] { --fs-h1: 52px; --fs-h2: 38px; --fs-h3: 24px; --fs-statement: 60px; }
+}
+/* Headings with their own sizes follow the same scale */
+html[data-space="stripe"] :is(.co1-title, .co2-title) { font-size: var(--fs-statement); }
+html[data-space="stripe"] .o3-step h3 { font-size: var(--fs-h2); }
+html[data-space="stripe"] .o1-btn { font-size: var(--fs-h3); }
+@media (min-width: 1024px) {
+  html[data-space="stripe"] .o1-btn { font-size: calc(var(--fs-h2) * 0.85); }
+}
+
+/* ---------- The panel ---------- */
+.rv {
+  position: fixed; z-index: 10000;   /* above the version badge */
+  right: max(12px, env(safe-area-inset-right, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  font: 400 13px/1.4 "Albert Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size-adjust: none; letter-spacing: 0; color: #2C2826; text-align: left;
+  transition: opacity 0.3s ease;
+}
+.rv *, .rv *::before, .rv *::after { box-sizing: border-box; font-size-adjust: none; }
+.rv button { font: inherit; color: inherit; margin: 0; cursor: pointer; }
+.rv p { margin: 0; }
+.rv svg { display: block; width: 16px; height: 16px; flex: none; }
+body:has(.mobile-menu:not([hidden])) .rv { opacity: 0; pointer-events: none; }
+/* phones: the version badge steps aside while the panel is open */
+@media (max-width: 767px) {
+  body:has(.rv:not(.is-min)) .vbadge { opacity: 0; pointer-events: none; }
+}
+
+/* collapsed: one pill */
+.rv-pill {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px 0 18px; border: 0; border-radius: 999px;
+  background: #C73E3C; color: #FFFFFF !important; font-weight: 600 !important;
+  box-shadow: 0 14px 30px -14px rgba(199, 62, 60, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+.rv-pill:hover { background: #AE3331; }
+.rv:not(.is-min) .rv-pill { display: none; }
+.rv-pill .rv-short { display: none; }
+@media (max-width: 399px) {   /* small phones: short text, so the pill stays clear of the version badge */
+  .rv-pill { gap: 8px; padding: 0 12px 0 14px; }
+  .rv-pill .rv-long { display: none; }
+  .rv-pill .rv-short { display: inline; }
+}
+.rv.is-min .rv-body { display: none; }
+
+/* open: a card */
+.rv-body {
+  width: min(344px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto;
+  padding: 16px; border-radius: 20px; background: rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: 0 0 0 1px rgba(44, 40, 38, 0.08), 0 28px 56px -24px rgba(20, 16, 14, 0.4);
+}
+.rv-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.rv-title { font-weight: 700; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #C73E3C; }
+.rv-min {
+  display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
+  background: #F5F3F2; color: #6B625F !important;
+}
+.rv-min:hover { background: #ECE8E6; color: #2C2826 !important; }
+.rv-label { margin: 0 0 6px; font-weight: 600; font-size: 12px; color: #6B625F; }
+.rv-seg { display: grid; gap: 4px; padding: 4px; border-radius: 14px; background: #F5F3F2; }
+.rv-seg-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rv-seg-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.rv-seg button {
+  display: grid; justify-items: center; align-content: center; gap: 1px; min-height: 48px; padding: 6px 4px; border: 0; border-radius: 10px;
+  background: transparent; color: #4E4745 !important; text-align: center; transition: background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+.rv-seg button b { font-weight: 700; font-size: 14px; }
+.rv-seg button span { font-size: 12px; color: #6B625F; }
+.rv-seg button:hover { background: rgba(255, 255, 255, 0.7); }
+.rv-seg button[aria-pressed="true"] { background: #FFFFFF; color: #C73E3C !important; box-shadow: 0 0 0 1px rgba(199, 62, 60, 0.35), 0 4px 10px -6px rgba(20, 16, 14, 0.25); }
+.rv-seg button[aria-pressed="true"] span { color: #C73E3C; }
+.rv-note { min-height: 36px; margin: 6px 2px 14px !important; font-size: 12px; line-height: 1.45; color: #6B625F; }
+.rv-share {
+  display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px;
+  background: #2C2826; color: #FFFFFF !important; font-weight: 600 !important;
+}
+.rv-share:hover { background: #171413; }
+.rv-status { min-height: 18px; margin-top: 8px !important; font-size: 12px; text-align: center; color: #2F7D5B; }
+.rv-status:empty { min-height: 0; margin-top: 0 !important; }
+.rv :focus-visible { outline: 2px solid #C73E3C; outline-offset: 2px; }
+
+/* the footer keeps clear of the panel at the very end of the page */
+.site-footer { padding-bottom: calc(28px + var(--rv-space, 0px)); }
+@media (min-width: 1024px) {
+  .site-footer { padding-bottom: calc(32px + var(--rv-space, 0px)); }
+}
+
+@media print { .rv { display: none; } }
+@media (prefers-reduced-motion: reduce) { .rv, .rv-seg button { transition: none; } }

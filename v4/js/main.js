@@ -218,6 +218,8 @@
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(function () { lineEls.forEach(splitLines); }, 150);
   });
+  /* the font and spacing review panel (js/review.js) changes the type: split again */
+  document.addEventListener('eptech:typechange', function () { lineEls.forEach(splitLines); });
 
   revealEls.forEach(function (el) {
     if (el.dataset.delay) el.style.setProperty('--d', el.dataset.delay);
@@ -292,6 +294,7 @@
       insightTitles[0].closest('.insights-grid').style.setProperty('--insight-title-h', (lines * lh) + 'px');
     };
     new ResizeObserver(evenTitles).observe(insightTitles[0].closest('.insights-grid'));
+    document.addEventListener('eptech:typechange', evenTitles);
     if (document.fonts) document.fonts.ready.then(evenTitles);
   }
 
