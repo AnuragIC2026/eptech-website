@@ -21,6 +21,7 @@
   <link rel="preload" href="assets/fonts/crimson-pro-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/albert-sans-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/ways-options.css">
 
   <script>
     /* Motion setup runs before first paint so revealed content never flashes. */
@@ -275,60 +276,171 @@
     </section>
 
     <!-- ============ 3. WAYS TO WORK WITH US ============ -->
-    <section class="ways section" data-zone="light" aria-labelledby="ways-title" data-ways>
+    <section class="wo section" data-zone="light" aria-labelledby="wo1-title">
       <div class="container">
-        <h2 class="section-title" id="ways-title" data-reveal="lines" data-exit>Ways to Work With Us</h2>
-
-        <!-- Audiences rotate every 7 s; the tab fills a progress line. Choosing one stops the rotation -->
-        <div class="ways-tabs" role="tablist" aria-label="Who we work with" data-reveal="rise" data-delay="1">
-          <button class="ways-tab" type="button" role="tab" id="ways-tab-0" aria-controls="ways-panel-0" aria-selected="true" tabindex="0">Electricity Distributors</button>
-          <button class="ways-tab" type="button" role="tab" id="ways-tab-1" aria-controls="ways-panel-1" aria-selected="false" tabindex="-1">Suppliers</button>
-          <button class="ways-tab" type="button" role="tab" id="ways-tab-2" aria-controls="ways-panel-2" aria-selected="false" tabindex="-1">Private Networks</button>
-          <button class="ways-tab" type="button" role="tab" id="ways-tab-3" aria-controls="ways-panel-3" aria-selected="false" tabindex="-1">Heat Networks</button>
-          <button class="ways-tab" type="button" role="tab" id="ways-tab-4" aria-controls="ways-panel-4" aria-selected="false" tabindex="-1">Water Networks</button>
-        </div>
-
-        <div class="ways-stage" data-reveal="rise" data-delay="2">
-          <div class="ways-photos">
-            <img class="is-in" src="assets/images/wwu-1-electricity-distributors.jpg" alt="" width="1600" height="1067" loading="lazy">
-            <img src="assets/images/wwu-2-suppliers.jpg" alt="" width="1600" height="1067" loading="lazy">
-            <img src="assets/images/wwu-3-private-networks.jpg" alt="" width="1600" height="1067" loading="lazy">
-            <img src="assets/images/wwu-6-community-energy.jpg" alt="" width="1600" height="1067" loading="lazy"><!-- Heat Networks: stand-in photo until a heat network image is chosen -->
-            <img src="assets/images/wwu-4-water-networks.jpg" alt="" width="1600" height="1067" loading="lazy">
-            <p class="ways-names" aria-hidden="true"><span class="is-in">Electricity Distributors</span><span>Suppliers</span><span>Private Networks</span><span>Heat Networks</span><span>Water Networks</span></p>
+        <p class="wo-tag"><span>Option 1</span>Audience index</p>
+        <h2 class="section-title" id="wo1-title" data-reveal="lines" data-exit>Ways to Work With Us</h2>
+        <div class="o1" data-o1 data-reveal="rise" data-delay="1">
+          <div class="o1-item is-open">
+            <button class="o1-btn" type="button" id="o1-btn-0" aria-expanded="true" aria-controls="o1-panel-0"><span class="o1-num">01</span><span class="o1-name">Electricity Distributors</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 8.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            <div class="o1-panel" id="o1-panel-0" role="region" aria-labelledby="o1-btn-0">
+              <div class="o1-card">
+                <div class="o1-photo"><img src="assets/images/wwu-1-electricity-distributors.jpg" alt="Electricity substation at night" width="1600" height="1067" loading="lazy"><span class="gtag o1-chip"><span class="gpill">Electricity Distributors</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M11 2.5 4.5 11h5l-1 6.5L15.5 9h-5l.5-6.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+                <div class="o1-body"><p>EPTECH provides core software and services needed for Independent Distribution Network Operators (IDNOs) to operate in the UK electricity market. Our software supports integration with UK electricity industry central systems through our regulatory interface and connectivity services. We also provide a comprehensive BPO service where our team takes over the day-to-day activities of running an IDNO.</p><div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="for-distributors/#mars"><span class="gpill">Mars</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="for-distributors/#emit"><span class="gpill">EMIT</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="for-distributors/#unity"><span class="gpill">Unity</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="for-distributors/#infinity"><span class="gpill">Infinity</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div><a class="link-chevron" href="for-distributors/"><span>Learn More</span><span class="sr-only"> about Electricity Distributors</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+              </div>
+            </div>
           </div>
-          <div class="ways-panel">
-            <div class="ways-item is-in" id="ways-panel-0" role="tabpanel" aria-labelledby="ways-tab-0">
-              <h3 class="sr-only">Electricity Distributors</h3>
+          <div class="o1-item">
+            <button class="o1-btn" type="button" id="o1-btn-1" aria-expanded="false" aria-controls="o1-panel-1"><span class="o1-num">02</span><span class="o1-name">Suppliers</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 8.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            <div class="o1-panel" id="o1-panel-1" role="region" aria-labelledby="o1-btn-1">
+              <div class="o1-card">
+                <div class="o1-photo"><img src="assets/images/wwu-2-suppliers.jpg" alt="Row of electricity meters" width="1600" height="1067" loading="lazy"><span class="gtag o1-chip"><span class="gpill">Suppliers</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3.5 13.5a6.5 6.5 0 1 1 13 0M10 13.5l3-4M2.5 16.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+                <div class="o1-body"><p>EPTECH provides all the systems needed by UK electricity and gas suppliers for meter point management, dataflow orchestration and central systems connectivity. Our pricing and risk management solutions can help bring speed and scale to your pricing and billing operations.</p><div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">SSI</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="contact/"><span class="gpill">DCC Adapter</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div><a class="link-chevron" href="industry-landscape/"><span>Learn More</span><span class="sr-only"> about Suppliers</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="o1-item">
+            <button class="o1-btn" type="button" id="o1-btn-2" aria-expanded="false" aria-controls="o1-panel-2"><span class="o1-num">03</span><span class="o1-name">Private Networks</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 8.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            <div class="o1-panel" id="o1-panel-2" role="region" aria-labelledby="o1-btn-2">
+              <div class="o1-card">
+                <div class="o1-photo"><img src="assets/images/wwu-3-private-networks.jpg" alt="Modern business park" width="1600" height="1067" loading="lazy"><span class="gtag o1-chip"><span class="gpill">Private Networks</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3.5 17.5v-10l5-3v13M8.5 17.5v-7l8 2.5v4.5M2.5 17.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+                <div class="o1-body"><p>EPTECH’s integrated software solutions can help private network operators efficiently manage network operations and billing in one unified platform. Multi-utility billing from electricity, water, gas, domestic and commercials, metering and sub-metering are all managed through one single unified platform.</p><div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div><a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Private Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="o1-item">
+            <button class="o1-btn" type="button" id="o1-btn-3" aria-expanded="false" aria-controls="o1-panel-3"><span class="o1-num">04</span><span class="o1-name">Heat Networks</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 8.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            <div class="o1-panel" id="o1-panel-3" role="region" aria-labelledby="o1-btn-3">
+              <div class="o1-card">
+                <div class="o1-photo"><img src="assets/images/wwu-6-community-energy.jpg" alt="" width="1600" height="1067" loading="lazy"><span class="gtag o1-chip"><span class="gpill">Heat Networks</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 17.5c3 0 5-2 5-5 0-3.5-3-5-3-8.5-2 1.5-3.5 3.5-3.5 6-1-.5-1.5-1.5-1.5-2.5-1.5 1.5-2 3-2 5 0 3 2 5 5 5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+                <div class="o1-body"><p>[Placeholder: a short description of how EPTECH works with heat network operators, to be supplied by EPTECH.]</p><div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div><a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Heat Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+              </div>
+            </div>
+          </div>
+          <div class="o1-item">
+            <button class="o1-btn" type="button" id="o1-btn-4" aria-expanded="false" aria-controls="o1-panel-4"><span class="o1-num">05</span><span class="o1-name">Water Networks</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 8.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            <div class="o1-panel" id="o1-panel-4" role="region" aria-labelledby="o1-btn-4">
+              <div class="o1-card">
+                <div class="o1-photo"><img src="assets/images/wwu-4-water-networks.jpg" alt="Water treatment works" width="1600" height="1067" loading="lazy"><span class="gtag o1-chip"><span class="gpill">Water Networks</span><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 2.5S4.5 9 4.5 12.5a5.5 5.5 0 0 0 11 0C15.5 9 10 2.5 10 2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+                <div class="o1-body"><p>Cortex is a multi-utility platform that helps utility companies embrace a digital-first future. Scalable and highly automated, it streamlines customer relationship management, billing, payments and debt recovery, helping utilities operate more efficiently and deliver better customer experiences.</p><div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div><a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Water Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wo section" data-zone="light" aria-labelledby="wo2-title" data-o2>
+      <div class="container">
+        <div class="o2-head">
+          <div><p class="wo-tag"><span>Option 2</span>Card rail</p>
+        <h2 class="section-title" id="wo2-title" data-reveal="lines" data-exit>Ways to Work With Us</h2></div>
+          <div class="o2-arrows"><button class="o2-arrow" type="button" data-dir="-1" aria-label="Previous audience"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12 5 7 10l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="o2-arrow" type="button" data-dir="1" aria-label="Next audience"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="m8 5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        </div>
+        <div class="o2-rail" tabindex="0" aria-label="Audiences, scroll sideways" data-reveal="rise" data-delay="1">
+          <article class="o2-card" aria-labelledby="o2-t0">
+            <div class="o2-photo"><img src="assets/images/wwu-1-electricity-distributors.jpg" alt="Electricity substation at night" width="1600" height="1067" loading="lazy"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M11 2.5 4.5 11h5l-1 6.5L15.5 9h-5l.5-6.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="o2-body">
+              <span class="o2-num">01</span>
+              <h3 id="o2-t0">Electricity Distributors</h3>
               <p>EPTECH provides core software and services needed for Independent Distribution Network Operators (IDNOs) to operate in the UK electricity market. Our software supports integration with UK electricity industry central systems through our regulatory interface and connectivity services. We also provide a comprehensive BPO service where our team takes over the day-to-day activities of running an IDNO.</p>
-              <div class="ways-feat"><h4 class="ways-feat-label">Featured Solutions</h4><ul class="ways-sols"><li><a href="for-distributors/#mars">Mars<span aria-hidden="true">↗</span></a></li><li><a href="for-distributors/#emit">EMIT<span aria-hidden="true">↗</span></a></li><li><a href="for-distributors/#unity">Unity<span aria-hidden="true">↗</span></a></li><li><a href="for-distributors/#infinity">Infinity<span aria-hidden="true">↗</span></a></li></ul></div>
+              <div class="o2-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="o2-sols"><li><a href="for-distributors/#mars">Mars<span aria-hidden="true">↗</span></a></li><li><a href="for-distributors/#emit">EMIT<span aria-hidden="true">↗</span></a></li><li><a href="for-distributors/#unity">Unity<span aria-hidden="true">↗</span></a></li><li><a href="for-distributors/#infinity">Infinity<span aria-hidden="true">↗</span></a></li></ul></div>
               <a class="link-chevron" href="for-distributors/"><span>Learn More</span><span class="sr-only"> about Electricity Distributors</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
-            <div class="ways-item" id="ways-panel-1" role="tabpanel" aria-labelledby="ways-tab-1">
-              <h3 class="sr-only">Suppliers</h3>
+          </article>
+          <article class="o2-card" aria-labelledby="o2-t1">
+            <div class="o2-photo"><img src="assets/images/wwu-2-suppliers.jpg" alt="Row of electricity meters" width="1600" height="1067" loading="lazy"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3.5 13.5a6.5 6.5 0 1 1 13 0M10 13.5l3-4M2.5 16.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="o2-body">
+              <span class="o2-num">02</span>
+              <h3 id="o2-t1">Suppliers</h3>
               <p>EPTECH provides all the systems needed by UK electricity and gas suppliers for meter point management, dataflow orchestration and central systems connectivity. Our pricing and risk management solutions can help bring speed and scale to your pricing and billing operations.</p>
-              <div class="ways-feat"><h4 class="ways-feat-label">Featured Solutions</h4><ul class="ways-sols"><li><a href="contact/">SSI<span aria-hidden="true">↗</span></a></li><li><a href="contact/">DCC Adapter<span aria-hidden="true">↗</span></a></li><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
+              <div class="o2-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="o2-sols"><li><a href="contact/">SSI<span aria-hidden="true">↗</span></a></li><li><a href="contact/">DCC Adapter<span aria-hidden="true">↗</span></a></li><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
               <a class="link-chevron" href="industry-landscape/"><span>Learn More</span><span class="sr-only"> about Suppliers</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
-            <div class="ways-item" id="ways-panel-2" role="tabpanel" aria-labelledby="ways-tab-2">
-              <h3 class="sr-only">Private Networks</h3>
+          </article>
+          <article class="o2-card" aria-labelledby="o2-t2">
+            <div class="o2-photo"><img src="assets/images/wwu-3-private-networks.jpg" alt="Modern business park" width="1600" height="1067" loading="lazy"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3.5 17.5v-10l5-3v13M8.5 17.5v-7l8 2.5v4.5M2.5 17.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="o2-body">
+              <span class="o2-num">03</span>
+              <h3 id="o2-t2">Private Networks</h3>
               <p>EPTECH’s integrated software solutions can help private network operators efficiently manage network operations and billing in one unified platform. Multi-utility billing from electricity, water, gas, domestic and commercials, metering and sub-metering are all managed through one single unified platform.</p>
-              <div class="ways-feat"><h4 class="ways-feat-label">Featured Solutions</h4><ul class="ways-sols"><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
+              <div class="o2-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="o2-sols"><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
               <a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Private Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
-            <div class="ways-item" id="ways-panel-3" role="tabpanel" aria-labelledby="ways-tab-3">
-              <h3 class="sr-only">Heat Networks</h3>
+          </article>
+          <article class="o2-card" aria-labelledby="o2-t3">
+            <div class="o2-photo"><img src="assets/images/wwu-6-community-energy.jpg" alt="" width="1600" height="1067" loading="lazy"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 17.5c3 0 5-2 5-5 0-3.5-3-5-3-8.5-2 1.5-3.5 3.5-3.5 6-1-.5-1.5-1.5-1.5-2.5-1.5 1.5-2 3-2 5 0 3 2 5 5 5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="o2-body">
+              <span class="o2-num">04</span>
+              <h3 id="o2-t3">Heat Networks</h3>
               <p>[Placeholder: a short description of how EPTECH works with heat network operators, to be supplied by EPTECH.]</p>
-              <div class="ways-feat"><h4 class="ways-feat-label">Featured Solutions</h4><ul class="ways-sols"><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
+              <div class="o2-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="o2-sols"><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
               <a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Heat Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
-            <div class="ways-item" id="ways-panel-4" role="tabpanel" aria-labelledby="ways-tab-4">
-              <h3 class="sr-only">Water Networks</h3>
+          </article>
+          <article class="o2-card" aria-labelledby="o2-t4">
+            <div class="o2-photo"><img src="assets/images/wwu-4-water-networks.jpg" alt="Water treatment works" width="1600" height="1067" loading="lazy"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 2.5S4.5 9 4.5 12.5a5.5 5.5 0 0 0 11 0C15.5 9 10 2.5 10 2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="o2-body">
+              <span class="o2-num">05</span>
+              <h3 id="o2-t4">Water Networks</h3>
               <p>Cortex is a multi-utility platform that helps utility companies embrace a digital-first future. Scalable and highly automated, it streamlines customer relationship management, billing, payments and debt recovery, helping utilities operate more efficiently and deliver better customer experiences.</p>
-              <div class="ways-feat"><h4 class="ways-feat-label">Featured Solutions</h4><ul class="ways-sols"><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
+              <div class="o2-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="o2-sols"><li><a href="contact/">Cortex<span aria-hidden="true">↗</span></a></li></ul></div>
+              <a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Water Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+        </div>
+        <div class="o2-dots"><button class="o2-dot" type="button" aria-label="Go to Electricity Distributors"></button><button class="o2-dot" type="button" aria-label="Go to Suppliers"></button><button class="o2-dot" type="button" aria-label="Go to Private Networks"></button><button class="o2-dot" type="button" aria-label="Go to Heat Networks"></button><button class="o2-dot" type="button" aria-label="Go to Water Networks"></button></div>
+      </div>
+    </section>
+
+    <section class="wo section" data-zone="light" aria-labelledby="wo3-title">
+      <div class="container">
+        <p class="wo-tag"><span>Option 3</span>Scroll story</p>
+        <h2 class="section-title" id="wo3-title" data-reveal="lines" data-exit>Ways to Work With Us</h2>
+        <div class="o3" data-o3>
+          <div class="o3-steps">
+            <div class="o3-step is-active">
+              <div class="o3-mphoto"><img src="assets/images/wwu-1-electricity-distributors.jpg" alt="Electricity substation at night" width="1600" height="1067" loading="lazy"></div>
+              <span class="o3-num"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M11 2.5 4.5 11h5l-1 6.5L15.5 9h-5l.5-6.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>01 / 05</span>
+              <h3>Electricity Distributors</h3>
+              <p>EPTECH provides core software and services needed for Independent Distribution Network Operators (IDNOs) to operate in the UK electricity market. Our software supports integration with UK electricity industry central systems through our regulatory interface and connectivity services. We also provide a comprehensive BPO service where our team takes over the day-to-day activities of running an IDNO.</p>
+              <div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="for-distributors/#mars"><span class="gpill">Mars</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="for-distributors/#emit"><span class="gpill">EMIT</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="for-distributors/#unity"><span class="gpill">Unity</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="for-distributors/#infinity"><span class="gpill">Infinity</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div>
+              <a class="link-chevron" href="for-distributors/"><span>Learn More</span><span class="sr-only"> about Electricity Distributors</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <div class="o3-step">
+              <div class="o3-mphoto"><img src="assets/images/wwu-2-suppliers.jpg" alt="Row of electricity meters" width="1600" height="1067" loading="lazy"></div>
+              <span class="o3-num"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3.5 13.5a6.5 6.5 0 1 1 13 0M10 13.5l3-4M2.5 16.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>02 / 05</span>
+              <h3>Suppliers</h3>
+              <p>EPTECH provides all the systems needed by UK electricity and gas suppliers for meter point management, dataflow orchestration and central systems connectivity. Our pricing and risk management solutions can help bring speed and scale to your pricing and billing operations.</p>
+              <div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">SSI</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="contact/"><span class="gpill">DCC Adapter</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div>
+              <a class="link-chevron" href="industry-landscape/"><span>Learn More</span><span class="sr-only"> about Suppliers</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <div class="o3-step">
+              <div class="o3-mphoto"><img src="assets/images/wwu-3-private-networks.jpg" alt="Modern business park" width="1600" height="1067" loading="lazy"></div>
+              <span class="o3-num"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3.5 17.5v-10l5-3v13M8.5 17.5v-7l8 2.5v4.5M2.5 17.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>03 / 05</span>
+              <h3>Private Networks</h3>
+              <p>EPTECH’s integrated software solutions can help private network operators efficiently manage network operations and billing in one unified platform. Multi-utility billing from electricity, water, gas, domestic and commercials, metering and sub-metering are all managed through one single unified platform.</p>
+              <div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div>
+              <a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Private Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <div class="o3-step">
+              <div class="o3-mphoto"><img src="assets/images/wwu-6-community-energy.jpg" alt="" width="1600" height="1067" loading="lazy"></div>
+              <span class="o3-num"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 17.5c3 0 5-2 5-5 0-3.5-3-5-3-8.5-2 1.5-3.5 3.5-3.5 6-1-.5-1.5-1.5-1.5-2.5-1.5 1.5-2 3-2 5 0 3 2 5 5 5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>04 / 05</span>
+              <h3>Heat Networks</h3>
+              <p>[Placeholder: a short description of how EPTECH works with heat network operators, to be supplied by EPTECH.]</p>
+              <div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div>
+              <a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Heat Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <div class="o3-step">
+              <div class="o3-mphoto"><img src="assets/images/wwu-4-water-networks.jpg" alt="Water treatment works" width="1600" height="1067" loading="lazy"></div>
+              <span class="o3-num"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 2.5S4.5 9 4.5 12.5a5.5 5.5 0 0 0 11 0C15.5 9 10 2.5 10 2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>05 / 05</span>
+              <h3>Water Networks</h3>
+              <p>Cortex is a multi-utility platform that helps utility companies embrace a digital-first future. Scalable and highly automated, it streamlines customer relationship management, billing, payments and debt recovery, helping utilities operate more efficiently and deliver better customer experiences.</p>
+              <div class="wo-feat"><h4 class="wo-feat-label">Featured Solutions</h4><ul class="wo-sols"><li><a class="gtag" href="contact/"><span class="gpill">Cortex</span><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></div>
               <a class="link-chevron" href="business-opportunities/"><span>Learn More</span><span class="sr-only"> about Water Networks</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </div>
+          <div class="o3-visual" aria-hidden="true"><img src="assets/images/wwu-1-electricity-distributors.jpg" alt="" width="1600" height="1067" loading="lazy" aria-hidden="true" class="is-in"><img src="assets/images/wwu-2-suppliers.jpg" alt="" width="1600" height="1067" loading="lazy" aria-hidden="true"><img src="assets/images/wwu-3-private-networks.jpg" alt="" width="1600" height="1067" loading="lazy" aria-hidden="true"><img src="assets/images/wwu-6-community-energy.jpg" alt="" width="1600" height="1067" loading="lazy" aria-hidden="true"><img src="assets/images/wwu-4-water-networks.jpg" alt="" width="1600" height="1067" loading="lazy" aria-hidden="true"><div class="o3-caps"><span class="gtag o3-cap is-in"><span class="gpill">Electricity Distributors</span><span class="coin"><svg viewBox="0 0 20 20"><path d="M11 2.5 4.5 11h5l-1 6.5L15.5 9h-5l.5-6.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag o3-cap"><span class="gpill">Suppliers</span><span class="coin"><svg viewBox="0 0 20 20"><path d="M3.5 13.5a6.5 6.5 0 1 1 13 0M10 13.5l3-4M2.5 16.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag o3-cap"><span class="gpill">Private Networks</span><span class="coin"><svg viewBox="0 0 20 20"><path d="M3.5 17.5v-10l5-3v13M8.5 17.5v-7l8 2.5v4.5M2.5 17.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag o3-cap"><span class="gpill">Heat Networks</span><span class="coin"><svg viewBox="0 0 20 20"><path d="M10 17.5c3 0 5-2 5-5 0-3.5-3-5-3-8.5-2 1.5-3.5 3.5-3.5 6-1-.5-1.5-1.5-1.5-2.5-1.5 1.5-2 3-2 5 0 3 2 5 5 5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag o3-cap"><span class="gpill">Water Networks</span><span class="coin"><svg viewBox="0 0 20 20"><path d="M10 2.5S4.5 9 4.5 12.5a5.5 5.5 0 0 0 11 0C15.5 9 10 2.5 10 2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div><div class="o3-progress"><span class="is-on"></span><span></span><span></span><span></span><span></span></div></div>
         </div>
       </div>
     </section>
@@ -493,7 +605,7 @@
   <script src="js/gb-map.js" defer></script>
   <script src="js/hero.js" defer></script>
   <script src="js/services.js" defer></script>
-  <script src="js/ways.js" defer></script>
+  <script src="js/ways-options.js" defer></script>
   <script src="js/main.js" defer></script>
 <a class="vbadge" href="../" aria-label="Version V4. See all versions">V4 · All versions</a>
 <style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}.vbadge{transition:transform .3s ease,opacity .3s ease}.vbadge.vb-hide{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}@media (max-width:767px){.vbadge{font-size:12px;padding:6px 11px}}body:has(.mobile-menu:not([hidden])) .vbadge{opacity:0;pointer-events:none}</style>
