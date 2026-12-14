@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Software and services to run your IDNO | EPTECH</title>
-  <meta name="description" content="From MPAN creation to DUoS billing and industry messaging, EPTECH provides the systems and support Independent Distribution Network Operators need to operate in the UK electricity market.">
+  <title>The modern operating system for UK IDNOs | EPTECH</title>
+  <meta name="description" content="Replace disconnected tools and spreadsheets with one connected platform, unifying commercials, operations, regulatory compliance, finance, and analytics.">
   <link rel="canonical" href="https://ep-techsolutions.com/for-distributors/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EPTECH">
-  <meta property="og:title" content="Software and services to run your IDNO | EPTECH">
-  <meta property="og:description" content="From MPAN creation to DUoS billing and industry messaging, EPTECH provides the systems and support Independent Distribution Network Operators need to operate in the UK electricity market.">
+  <meta property="og:title" content="The modern operating system for UK IDNOs | EPTECH">
+  <meta property="og:description" content="Replace disconnected tools and spreadsheets with one connected platform, unifying commercials, operations, regulatory compliance, finance, and analytics.">
   <meta property="og:url" content="https://ep-techsolutions.com/for-distributors/">
   <meta property="og:image" content="https://ep-techsolutions.com/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -20,9 +20,10 @@
 
   <link rel="preload" href="../assets/fonts/crimson-pro-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/albert-sans-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="../css/review.css?v=20261214b">
-  <script src="../js/review.js?v=20261214b"></script>   <!-- font and spacing review panel: temporary -->
+  <link rel="stylesheet" href="../css/styles.css?v=20261214c">
+  <link rel="stylesheet" href="../css/idno.css?v=20261214c">
+  <link rel="stylesheet" href="../css/review.css?v=20261214c">
+  <script src="../js/review.js?v=20261214c"></script>   <!-- font and spacing review panel: temporary -->
 
   <script>
     /* Motion setup runs before first paint so revealed content never flashes. */
@@ -55,7 +56,7 @@
   </script>
 </head>
 
-<body data-zone="light">
+<body data-zone="light" class="page-idno">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============ HEADER ============ -->
@@ -121,21 +122,92 @@
 
   <main id="main">
 
-    <!-- ============ 1. HERO (text left, photo right with the seven solutions) ============ -->
-    <section class="hero il-hero fd-hero" data-zone="light" aria-labelledby="hero-title">
+    <!-- ============ 1. HERO: the value proposition, with INFINITY's live view ============ -->
+    <section class="hero idno-hero" data-zone="light" aria-labelledby="hero-title">
       <canvas class="hero-dots" aria-hidden="true"></canvas>
-      <div class="container fd-hero-grid">
-        <div class="fd-hero-text">
-          <p class="label" data-reveal="rise">Solutions · For distributors</p>
-          <h1 class="hero-title" id="hero-title" data-reveal="rise">Software and services to run your IDNO</h1>
-          <p class="hero-intro" data-reveal="rise" data-delay="2">From MPAN creation to DUoS billing and industry messaging, EPTECH provides the systems and support Independent Distribution Network Operators need to operate in the UK electricity market.</p>
-          <div class="hero-actions" data-reveal="rise" data-delay="3"><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link-chevron" href="../contact/"><span>Talk to a Consultant</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="container idno-hero-grid">
+        <div class="idno-hero-text">
+          <p class="label" data-reveal="rise">For UK IDNOs</p>
+          <h1 class="hero-title" id="hero-title" data-reveal="rise">The modern operating system for UK IDNOs.</h1>
+          <p class="hero-intro" data-reveal="rise" data-delay="2">Replace disconnected tools and spreadsheets with one connected platform, unifying commercials, operations, regulatory compliance, finance, and analytics.</p>
+          <div class="hero-actions" data-reveal="rise" data-delay="3">
+            <button class="btn btn-primary" type="button" data-walkthrough>Book a Walkthrough <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <a class="link-chevron" href="#architecture"><span>Explore the Architecture</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="idno-trust" data-reveal="rise" data-delay="4">
+            <li><span class="idno-dot" aria-hidden="true"></span>Single source of truth</li>
+            <li><span class="idno-dot is-purple" aria-hidden="true"></span>Live DIP, DTN &amp; CSS sync</li>
+            <li><span class="idno-dot" aria-hidden="true"></span>£0 regulatory change fees</li>
+          </ul>
         </div>
-        <div class="fd-hero-media" data-reveal="rise" data-delay="2">
-          <img src="../assets/images/wwu-1-electricity-distributors.jpg" alt="" width="1600" height="1067">
-          <nav class="fd-hero-panel" aria-label="Our solutions">
-            <ul><li><a class="gpill" href="#infinity">Infinity</a></li><li><a class="gpill" href="#emit">EMIT</a></li><li><a class="gpill" href="#mprs-hosting">MPRS Hosting</a></li><li><a class="gpill" href="#unity">Unity</a></li><li><a class="gpill" href="#mars">Mars</a></li><li><a class="gpill" href="#atlas">ATLAS</a></li><li><a class="gpill" href="#bpo-service">BPO Service</a></li></ul>
-          </nav>
+
+        <div class="idno-visual" data-reveal="rise" data-delay="2">
+          <div class="idno-stage">
+            <div class="idno-window">
+              <div class="idno-bar">
+                <p class="idno-product"><span class="idno-mark" aria-hidden="true"><i></i><i></i><i></i></span>INFINITY <span class="idno-sep" aria-hidden="true">·</span> <span class="idno-product-sub">Core OS</span></p>
+                <p class="idno-live"><span class="idno-live-dot" aria-hidden="true"></span>Live · All systems in sync</p>
+              </div>
+
+              <div class="idno-kpis">
+                <div class="idno-kpi">
+                  <p class="idno-kpi-head">Billing Coverage <span class="idno-dot" aria-hidden="true"></span></p>
+                  <p class="idno-kpi-value"><span class="sr-only">100%</span><span aria-hidden="true"><span data-count="100">100</span>%</span></p>
+                  <p class="idno-kpi-sub">Zero unbilled energised MPANs</p>
+                </div>
+                <div class="idno-kpi">
+                  <p class="idno-kpi-head">Market Gateways <span class="idno-dot is-purple" aria-hidden="true"></span></p>
+                  <p class="idno-kpi-value">Live Sync</p>
+                  <p class="idno-kpi-sub is-purple">DIP · DTN · CSS · ECOES</p>
+                </div>
+              </div>
+
+              <figure class="idno-chart" data-idno-chart>
+                <figcaption class="idno-chart-head">
+                  <span>Site Yield vs. Business Plan</span>
+                  <span class="idno-legend"><span><i class="idno-key-real" aria-hidden="true"></i>Realised</span><span><i class="idno-key-plan" aria-hidden="true"></i>Plan</span></span>
+                </figcaption>
+                <svg class="idno-chart-svg" viewBox="0 0 420 104" role="img" aria-label="Site yield versus business plan: realised yield rises from Q1 to Q4 and stays above plan">
+                  <defs>
+                    <linearGradient id="idno-area" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#F64D52" stop-opacity="0.18"/>
+                      <stop offset="100%" stop-color="#F64D52" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <line x1="0" y1="20" x2="420" y2="20" class="idno-grid"/>
+                  <line x1="0" y1="52" x2="420" y2="52" class="idno-grid"/>
+                  <line x1="0" y1="84" x2="420" y2="84" class="idno-grid"/>
+                  <path class="idno-plan" d="M 8 74 C 82 69, 156 59, 226 50 C 296 41, 354 34, 412 26"/>
+                  <path class="idno-area" d="M 8 72 C 78 65, 148 52, 224 40 C 296 28, 356 20, 412 12 L 412 84 L 8 84 Z" fill="url(#idno-area)"/>
+                  <path class="idno-real" pathLength="100" d="M 8 72 C 78 65, 148 52, 224 40 C 296 28, 356 20, 412 12"/>
+                  <circle class="idno-end-halo" cx="412" cy="12" r="7"/>
+                  <circle class="idno-end" cx="412" cy="12" r="3.2"/>
+                  <text x="8" y="100" class="idno-q">Q1</text>
+                  <text x="142" y="100" class="idno-q">Q2</text>
+                  <text x="276" y="100" class="idno-q">Q3</text>
+                  <text x="412" y="100" class="idno-q" text-anchor="end">Q4</text>
+                </svg>
+              </figure>
+
+              <div class="idno-pillars" role="group" aria-label="EPTECH platform pillars">
+                <button type="button" class="idno-pillar" data-pillar="0" aria-pressed="true">Commercials</button>
+                <button type="button" class="idno-pillar" data-pillar="1" aria-pressed="false">Operations</button>
+                <button type="button" class="idno-pillar" data-pillar="2" aria-pressed="false">Compliance</button>
+                <button type="button" class="idno-pillar" data-pillar="3" aria-pressed="false">Finance</button>
+                <button type="button" class="idno-pillar" data-pillar="4" aria-pressed="false">Analytics</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- the floating card: what the chosen pillar syncs, and where -->
+          <div class="idno-sync" data-tone="coral">
+            <div class="idno-sync-top">
+              <p class="idno-sync-tag">Commercials → INFINITY</p>
+              <span class="idno-sync-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i></span>
+            </div>
+            <p class="idno-sync-text">Adoption quote &amp; AVP baseline synced directly into billing.</p>
+            <span class="idno-sync-progress" aria-hidden="true"></span>
+          </div>
         </div>
       </div>
       <button class="map-toggle" type="button" aria-label="Pause animation">
@@ -144,223 +216,175 @@
       </button>
     </section>
 
-    <!-- ============ 2. THE CHALLENGE ============ -->
-    <section class="il-section il-grey section" data-zone="light" aria-labelledby="challenge-title">
+    <!-- ============ 2. PLATFORM ARCHITECTURE: six systems around INFINITY ============ -->
+    <section class="section idno-arch-section" id="architecture" data-zone="light" aria-labelledby="arch-title">
       <div class="container">
-        <div class="il-head">
-          <p class="label" data-reveal="rise">The challenge</p>
-          <h2 class="section-title" id="challenge-title" data-reveal="lines" data-exit>Running an IDNO means meeting market regulations every day</h2>
+        <div class="idno-center-head">
+          <p class="label" data-reveal="rise">Platform architecture</p>
+          <h2 class="section-title" id="arch-title" data-reveal="lines" data-exit>Every system an IDNO needs. Built around one unified core.</h2>
+          <p class="section-intro" data-reveal="rise" data-delay="2">INFINITY, our core system, anchors every site, asset, MPAN lifecycle, asset registry, and billing in one place, connecting registration, energisation, network operations, realised revenue, and business intelligence without brittle handoffs.</p>
         </div>
-        <ol class="fd-four" data-reveal="stagger">
-          <li class="svc-card"><div class="svc-body"><span class="coin il-coin fd-num" aria-hidden="true">1</span><h3>Keeping every MPAN right</h3><p>Each MPAN must be created, registered to a supplier and kept up to date for its whole life.</p></div></li>
-          <li class="svc-card"><div class="svc-body"><span class="coin il-coin fd-num" aria-hidden="true">2</span><h3>Talking to many central systems</h3><p>DTN, CSS, RDP and now the MHHS DIP each have their own rules and formats.</p></div></li>
-          <li class="svc-card"><div class="svc-body"><span class="coin il-coin fd-num" aria-hidden="true">3</span><h3>Billing suppliers accurately</h3><p>DUoS charges for half-hourly and non-half-hourly, CVA and SVA customers.</p></div></li>
-          <li class="svc-card"><div class="svc-body"><span class="coin il-coin fd-num" aria-hidden="true">4</span><h3>Doing more with a small team</h3><p>Day-to-day operations take time away from building and running the network.</p></div></li>
-        </ol>
-      </div>
-    </section>
 
-    <!-- ============ 3. HOW IT FITS TOGETHER ============ -->
-    <section class="il-section section" data-zone="light" aria-labelledby="fit-title">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head-main">
-            <p class="label" data-reveal="rise">How it fits together</p>
-            <h2 class="section-title" id="fit-title" data-reveal="lines" data-exit>From new connection to supplier bill</h2>
-          </div>
-          <p class="section-intro" data-reveal="rise" data-delay="2">Four steps every IDNO runs, the EPTECH product behind each one, and how they connect to the market. Use one product, or let us run the lot.</p>
-        </div>
-        <div class="fd-fit" data-reveal="rise">
-          <p class="fd-fit-start"><span class="fd-dark-pill">Your IDNO network</span> <span>New connections, sites and customers start here <span aria-hidden="true">↓</span></span></p>
-          <ol class="fd-steps">
-            <li class="fd-step"><p class="fd-step-cap"><span class="coin" aria-hidden="true">1</span>Step 1</p><h3>Create and manage MPANs</h3><p>Every new connection gets an MPAN, kept up to date for its whole life.</p><a class="gpill" href="#infinity">Infinity</a></li>
-            <li class="fd-step"><p class="fd-step-cap"><span class="coin" aria-hidden="true">2</span>Step 2</p><h3>Register with suppliers</h3><p>Each MPAN is registered to the supplier serving that customer.</p><a class="gpill" href="#mprs-hosting">MPRS Hosting</a></li>
-            <li class="fd-step"><p class="fd-step-cap"><span class="coin" aria-hidden="true">3</span>Step 3</p><h3>Manage unmetered supplies</h3><p>Street lighting and other unmetered loads are inventoried and settled.</p><a class="gpill" href="#unity">Unity</a></li>
-            <li class="fd-step"><p class="fd-step-cap"><span class="coin" aria-hidden="true">4</span>Step 4</p><h3>Bill suppliers</h3><p>DUoS charges are calculated and billed to every supplier on the network.</p><a class="gpill" href="#infinity">Infinity</a></li>
-          </ol>
-          <div class="fd-market">
-            <p class="label">Market</p>
-            <h3>Industry central systems</h3>
-            <ul><li>DTN</li><li>CSS</li><li>RDP</li><li>DIP (MHHS)</li></ul>
-            <p>and the suppliers on your network</p>
-          </div>
-          <p class="fd-band fd-band-emit"><a href="#emit"><strong>EMIT</strong></a> sends and receives the market messages behind every step.</p>
-          <p class="fd-band fd-band-bpo"><a href="#bpo-service"><strong>BPO Service.</strong></a> Prefer not to run it yourself? Our team can take on any or all of these steps for you.</p>
-          <p class="fd-toolkit">Also in the IDNO toolkit: <a href="#mars">Mars</a>, <a href="#atlas">ATLAS</a> <span class="fd-ph">[Where Mars and ATLAS fit in this picture: to be confirmed]</span></p>
-        </div>
-      </div>
-    </section>
+        <div class="idno-arch" data-reveal="rise">
+          <div class="idno-arch-grid" data-idno-arch>
+            <svg class="idno-links" aria-hidden="true"></svg>
 
-    <!-- ============ 4. OUR SOLUTIONS (seven product cards; the picture side alternates on desktop) ============ -->
-    <section class="il-section il-grey section" id="solutions" data-zone="light" aria-labelledby="solutions-title">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head-main">
-            <p class="label" data-reveal="rise">Our solutions</p>
-            <h2 class="section-title" id="solutions-title" data-reveal="lines" data-exit>Seven solutions, one partner for your IDNO</h2>
+            <div class="idno-col is-left">
+              <button type="button" class="idno-node" data-arch="atlas" aria-pressed="false">
+                <span class="idno-node-top"><b>ATLAS (AVP)</b><span class="idno-dot" aria-hidden="true"></span></span>
+                <span class="idno-node-desc">Asset valuation &amp; adoption</span>
+              </button>
+              <button type="button" class="idno-node" data-arch="mars" aria-pressed="false">
+                <span class="idno-node-top"><b>MARS (REGS)</b><span class="idno-dot" aria-hidden="true"></span></span>
+                <span class="idno-node-desc">MPAN registration &amp; lifecycle</span>
+              </button>
+              <button type="button" class="idno-node" data-arch="servicedesk" aria-pressed="false">
+                <span class="idno-node-top"><b>IDNO SERVICE DESK</b><span class="idno-dot" aria-hidden="true"></span></span>
+                <span class="idno-node-desc">Unified operations</span>
+              </button>
+            </div>
+
+            <div class="idno-core idno-node is-active" data-arch="infinity" role="button" tabindex="0" aria-pressed="true">
+              <div class="idno-core-head">
+                <div>
+                  <p class="idno-core-kicker">INFINITY (LDSO)</p>
+                  <h3 class="idno-core-title">Central Source of Truth</h3>
+                </div>
+                <span class="idno-tag is-purple">Core OS</span>
+              </div>
+              <ul class="idno-tiles">
+                <li>Sites &amp; Connections</li>
+                <li>Asset Registry</li>
+                <li>MPAN Management</li>
+                <li>DUoS &amp; CVA Billing</li>
+                <li>Outage &amp; Customer Comms</li>
+                <li>Revenue Analytics &amp; BI</li>
+              </ul>
+            </div>
+
+            <div class="idno-col is-right">
+              <button type="button" class="idno-node" data-arch="emit" aria-pressed="false">
+                <span class="idno-node-top"><b>EMIT</b><span class="idno-dot is-purple" aria-hidden="true"></span></span>
+                <span class="idno-node-desc">Google Cloud orchestration</span>
+              </button>
+              <button type="button" class="idno-node" data-arch="unity" aria-pressed="false">
+                <span class="idno-node-top"><b>UNITY (UMSO)</b><span class="idno-dot is-purple" aria-hidden="true"></span></span>
+                <span class="idno-node-desc">Unmetered supplies</span>
+              </button>
+              <button type="button" class="idno-node" data-arch="external" aria-pressed="false">
+                <span class="idno-node-top"><b>External Interfaces</b><span class="idno-tag is-purple is-small">GB Market</span></span>
+                <span class="idno-chips"><span>DIP</span><span>DTN</span><span>CSS</span><span>ECOES</span></span>
+              </button>
+            </div>
           </div>
-          <p class="section-intro" data-reveal="rise" data-delay="2">Each product works on its own or together. Choose what you need, or let our BPO team run it for you.</p>
+
+          <p class="idno-caption" aria-live="polite"><span class="idno-dot" aria-hidden="true"></span><span class="idno-caption-text"><strong>INFINITY (LDSO):</strong> Central source of truth uniting Sites, Assets, MPANs, Billing, Revenue Analysis, and Customer Comms in one schema.</span></p>
         </div>
-        <div class="fd-products">
-          <article class="svc-card fd-product" id="infinity" aria-labelledby="infinity-title" data-reveal="rise">
-            <div class="svc-viz fd-viz" aria-hidden="true"><div class="fd-list"><p class="fd-list-head">Infinity <span class="ops-live"><i></i>Live</span></p><p class="fd-list-row"><span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>MPAN creation and management</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>DUoS billing for SVA and CVA customers</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Dataflow management</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>CRM</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Summary dashboards</b><span class="fd-inc">Included</span></p></div></div>
-            <div class="svc-body fd-body">
-              <p class="fd-meta"><span class="svc-tag">Core platform</span><span class="fd-count">1 of 7</span></p>
-              <h3 class="fd-name" id="infinity-title">Infinity</h3>
-              <p class="fd-line">The core cloud system for IDNOs to manage MPANs and bill electricity suppliers.</p>
-              <p>Infinity covers the full MPAN lifecycle, from creation and energisation to updates, Priority Services Register maintenance and disconnection. It bills half-hourly and non-half-hourly customers, including CVA and SVA customers, and manages the market messages relevant to IDNOs.</p>
-              <p class="label fd-feat-label">Key features</p>
-              <ul class="fd-feats"><li>MPAN creation and management</li><li>DUoS billing for SVA and CVA customers</li><li>Dataflow management</li><li>CRM</li><li>Summary dashboards</li><li>Power BI data lake for custom dashboards</li></ul>
-              <div class="fd-foot"><p class="fd-proof"><span class="coin is-green" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Hosted on Google Cloud</p><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-            </div>
-          </article>
-          <article class="svc-card fd-product" id="emit" aria-labelledby="emit-title" data-reveal="rise">
-            <div class="svc-viz fd-viz" aria-hidden="true"><div class="fd-emit"><span class="gpill fd-emit-src">Your systems</span><span class="fd-emit-line"></span><span class="coin fd-emit-hub">EMIT</span><span class="fd-emit-line"></span><div class="fd-tags"><span class="gtag">Data Integration Platform<span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">Data Transfer Network<span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">Central Switching Service<span class="coin is-green"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">Registration Data Provider<span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div></div></div>
-            <div class="svc-body fd-body">
-              <p class="fd-meta"><span class="svc-tag">Market connectivity</span><span class="fd-count">2 of 7</span></p>
-              <h3 class="fd-name" id="emit-title">EMIT</h3>
-              <p class="fd-line">One interface to the industry’s central systems.</p>
-              <p>EMIT lets IDNOs communicate with multiple industry central systems from one place. It has passed industry code qualification and supports secure straight-through processing. Its newest addition is a DIP interface for the Market-wide Half-Hourly Settlement (MHHS) programme.</p>
-              <p class="label fd-feat-label">Key features</p>
-              <ul class="fd-feats"><li>Data Integration Platform (DIP)</li><li>Data Transfer Network (DTN)</li><li>Central Switching Service (CSS)</li><li>Registration Data Provider (RDP)</li></ul>
-              <div class="fd-foot"><p class="fd-proof"><span class="coin is-green" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Passed industry code qualification</p><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-            </div>
-          </article>
-          <article class="svc-card fd-product" id="mprs-hosting" aria-labelledby="mprs-hosting-title" data-reveal="rise">
-            <div class="svc-viz fd-viz" aria-hidden="true"><div class="fd-tags"><span class="gtag">Hosted MPRS service<span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">Processing of MPRS updates<span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag"><span class="fd-ph">[Service levels or support hours]</span><span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div></div>
-            <div class="svc-body fd-body">
-              <p class="fd-meta"><span class="svc-tag">Market connectivity</span><span class="fd-count">3 of 7</span></p>
-              <h3 class="fd-name" id="mprs-hosting-title">MPRS Hosting</h3>
-              <p class="fd-line">We host and run MPRS for you.</p>
-              <p>MPRS is the registration service that links MPANs to suppliers. EPTECH hosts MPRS and manages and processes MPRS updates, helping IDNOs meet their licence obligation to keep every MPAN registered to a supplier.</p>
-              <p class="label fd-feat-label">Key features</p>
-              <ul class="fd-feats"><li>Hosted MPRS service</li><li>Processing of MPRS updates</li><li><span class="fd-ph">[Service levels or support hours]</span></li></ul>
-              <div class="fd-foot"><p class="fd-proof"><span class="coin is-green" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="fd-ph">[Number of IDNOs whose MPRS we host]</span></p><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-            </div>
-          </article>
-          <article class="svc-card fd-product" id="unity" aria-labelledby="unity-title" data-reveal="rise">
-            <div class="svc-viz fd-viz" aria-hidden="true"><div class="fd-tags"><span class="gtag">Unmetered MPAN management<span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">UMS inventory management<span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">DIP integration<span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">HH-settled UMS before and after MHHS<span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">UMS dataflow management<span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="gtag">UMS certificate production and management<span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div></div>
-            <div class="svc-body fd-body">
-              <p class="fd-meta"><span class="svc-tag">Unmetered supplies</span><span class="fd-count">4 of 7</span></p>
-              <h3 class="fd-name" id="unity-title">Unity</h3>
-              <p class="fd-line">Helps IDNOs perform the Unmetered Supplies Operator (UMSO) role.</p>
-              <p>Unity was developed with IMServ/PDA, who operate it as a managed service on behalf of IDNOs. It manages unmetered MPANs and inventories and supports half-hourly settled unmetered supplies before and after MHHS.</p>
-              <p class="label fd-feat-label">Key features</p>
-              <ul class="fd-feats"><li>Unmetered MPAN management</li><li>UMS inventory management</li><li>DIP integration</li><li>HH-settled UMS before and after MHHS</li><li>UMS dataflow management</li><li>UMS certificate production and management</li></ul>
-              <div class="fd-foot"><p class="fd-proof"><span class="coin is-green" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Operated with IMServ/PDA as a managed service</p><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-            </div>
-          </article>
-          <article class="svc-card fd-product" id="mars" aria-labelledby="mars-title" data-reveal="rise">
-            <div class="svc-viz fd-viz" aria-hidden="true"><div class="fd-soon"><b>Mars</b><span class="fd-ph">[Product screenshot or visual to come]</span></div></div>
-            <div class="svc-body fd-body">
-              <p class="fd-meta"><span class="svc-tag is-soft">[Category]</span><span class="fd-count">5 of 7</span></p>
-              <h3 class="fd-name" id="mars-title">Mars</h3>
-              <p class="fd-line"><span class="fd-ph">[One line on what Mars does and who it is for]</span></p>
-              <p><span class="fd-ph">[Two or three sentences describing Mars: the problem it solves for IDNOs and how it works.]</span></p>
-              <p class="label fd-feat-label">Key features</p>
-              <ul class="fd-feats"><li><span class="fd-ph">[Key feature 1]</span></li><li><span class="fd-ph">[Key feature 2]</span></li><li><span class="fd-ph">[Key feature 3]</span></li></ul>
-              <div class="fd-foot"><p class="fd-proof"><span class="coin is-green" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="fd-ph">[One proof point, for example a qualification or client result]</span></p><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-            </div>
-          </article>
-          <article class="svc-card fd-product" id="atlas" aria-labelledby="atlas-title" data-reveal="rise">
-            <div class="svc-viz fd-viz" aria-hidden="true"><div class="fd-soon"><b>ATLAS</b><span class="fd-ph">[Product screenshot or visual to come]</span></div></div>
-            <div class="svc-body fd-body">
-              <p class="fd-meta"><span class="svc-tag is-soft">[Category]</span><span class="fd-count">6 of 7</span></p>
-              <h3 class="fd-name" id="atlas-title">ATLAS</h3>
-              <p class="fd-line"><span class="fd-ph">[One line on what ATLAS does and who it is for]</span></p>
-              <p><span class="fd-ph">[Two or three sentences describing ATLAS: the problem it solves for IDNOs and how it works.]</span></p>
-              <p class="label fd-feat-label">Key features</p>
-              <ul class="fd-feats"><li><span class="fd-ph">[Key feature 1]</span></li><li><span class="fd-ph">[Key feature 2]</span></li><li><span class="fd-ph">[Key feature 3]</span></li></ul>
-              <div class="fd-foot"><p class="fd-proof"><span class="coin is-green" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="fd-ph">[One proof point]</span></p><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-            </div>
-          </article>
-          <article class="svc-card fd-product" id="bpo-service" aria-labelledby="bpo-service-title" data-reveal="rise">
-            <div class="svc-viz fd-viz" aria-hidden="true"><div class="fd-list"><p class="fd-list-head">BPO Service <span class="ops-live"><i></i>Live</span></p><p class="fd-list-row"><span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>MPAN creation and management</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Billing</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>External and internal reporting</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin is-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Charging-related submissions</b><span class="fd-inc">Included</span></p><p class="fd-list-row"><span class="coin"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Market domain data</b><span class="fd-inc">Included</span></p></div></div>
-            <div class="svc-body fd-body">
-              <p class="fd-meta"><span class="svc-tag">Managed service</span><span class="fd-count">7 of 7</span></p>
-              <h3 class="fd-name" id="bpo-service-title">BPO Service</h3>
-              <p class="fd-line">Our team runs your day-to-day IDNO operations.</p>
-              <p>EPTECH’s BPO service takes over the day-to-day activities of running an IDNO, tailored to each client. The scope can be small or large, from MPAN creation and management through to billing, industry standard data and annual schedule of charges templates.</p>
-              <p class="label fd-feat-label">Key features</p>
-              <ul class="fd-feats"><li>MPAN creation and management</li><li>Billing</li><li>External and internal reporting</li><li>Charging-related submissions</li><li>Market domain data</li><li>Line loss factors</li><li>Service desk</li></ul>
-              <div class="fd-foot"><p class="fd-proof"><span class="coin is-green" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.3 2.6 2.5L12 5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="fd-ph">[Number of IDNOs using the BPO service]</span></p><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-            </div>
-          </article>
+
+        <div class="idno-callout" data-reveal="rise">
+          <p><span class="coin is-purple-coin" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 15a4.5 4.5 0 0 0 4.5 4.5H18a3.75 3.75 0 0 0 1.33-7.26 3 3 0 0 0-3.76-3.85 5.25 5.25 0 0 0-10.23 2.33A4.5 4.5 0 0 0 2.25 15Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Cloud-native architecture</strong> · Built to adapt to regulatory change (MHHS, BSC, REC) at <strong>£0 additional cost</strong>.</span></p>
+          <button type="button" class="idno-textbtn" data-walkthrough data-note="Requesting the EPTECH IDNO Architecture Brief">Request architecture brief <svg viewBox="0 0 24 12" width="20" height="10" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>
       </div>
     </section>
 
-    <!-- ============ 5. OUR CLIENTS (logos and quotes to come from EPTECH) ============ -->
-    <section class="il-section section" data-zone="light" aria-labelledby="clients-title">
+    <!-- ============ 3. CLIENT CHALLENGES SOLVED ============ -->
+    <section class="section idno-ch-section" id="why-eptech" data-zone="light" aria-labelledby="ch-title">
       <div class="container">
-        <div class="section-head">
-          <div class="section-head-main">
-            <p class="label" data-reveal="rise">Our clients</p>
-            <h2 class="section-title" id="clients-title" data-reveal="lines" data-exit>Trusted by IDNOs across Great Britain</h2>
-          </div>
-          <p class="section-intro" data-reveal="rise" data-delay="2">Some of the IDNOs that rely on EPTECH every day.</p>
+        <div class="idno-left-head">
+          <p class="label" data-reveal="rise">Solved by one platform</p>
+          <h2 class="section-title" id="ch-title" data-reveal="lines" data-exit>Built to eliminate the friction of fragmented systems.</h2>
         </div>
-        <ul class="fd-logos" data-reveal="rise"><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li><li><span class="fd-ph">[Client logo]</span></li></ul>
-        <div class="fd-quotes" data-reveal="stagger">
-          <figure class="svc-card fd-quote"><div class="svc-body"><p class="fd-quote-top"><span class="fd-quote-mark" aria-hidden="true">“</span><span class="svc-tag is-soft">[Product used]</span></p><blockquote><span class="fd-ph">[Client testimonial: one or two sentences on the result EPTECH delivered.]</span></blockquote><figcaption><b><span class="fd-ph">[Name]</span></b><span><span class="fd-ph">[Job title], [IDNO]</span></span></figcaption></div></figure>
-          <figure class="svc-card fd-quote"><div class="svc-body"><p class="fd-quote-top"><span class="fd-quote-mark" aria-hidden="true">“</span><span class="svc-tag is-soft">[Product used]</span></p><blockquote><span class="fd-ph">[Client testimonial: one or two sentences on the result EPTECH delivered.]</span></blockquote><figcaption><b><span class="fd-ph">[Name]</span></b><span><span class="fd-ph">[Job title], [IDNO]</span></span></figcaption></div></figure>
-          <figure class="svc-card fd-quote"><div class="svc-body"><p class="fd-quote-top"><span class="fd-quote-mark" aria-hidden="true">“</span><span class="svc-tag is-soft">[Product used]</span></p><blockquote><span class="fd-ph">[Client testimonial: one or two sentences on the result EPTECH delivered.]</span></blockquote><figcaption><b><span class="fd-ph">[Name]</span></b><span><span class="fd-ph">[Job title], [IDNO]</span></span></figcaption></div></figure>
+
+        <div class="idno-ch" data-idno-ch data-reveal="rise">
+          <div class="idno-ch-item">
+            <button type="button" class="idno-ch-btn" id="ch-btn-1" aria-expanded="true" aria-controls="ch-panel-1"><span class="idno-ch-num">01</span><span class="idno-ch-title">Eliminate revenue leakage</span><svg class="idno-ch-chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="idno-ch-panel" id="ch-panel-1" role="region" aria-labelledby="ch-btn-1">
+              <div class="idno-ch-card">
+                <div class="idno-ch-silo"><p class="idno-ch-label is-purple">The siloed reality</p><p>Your billing system lacks real-time visibility into ASC increases, energisations, and LLFC changes held inside the MPAN registration system, leading to silent under-billing month after month.</p></div>
+                <div class="idno-ch-with"><p class="idno-ch-label">With EPTECH OS</p><p>MARS (REGS) streams every energisation, ASC, and LLFC update directly into INFINITY’s central source of truth, updating DUoS and CVA billing parameters the moment changes occur.</p><p class="idno-proof"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4.5 12.75l6 6 9-13.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>100% live sync from MPAN details to billing</span></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="idno-ch-item">
+            <button type="button" class="idno-ch-btn" id="ch-btn-2" aria-expanded="false" aria-controls="ch-panel-2"><span class="idno-ch-num">02</span><span class="idno-ch-title">Close billing gaps &amp; retro-changes</span><svg class="idno-ch-chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="idno-ch-panel" id="ch-panel-2" role="region" aria-labelledby="ch-btn-2">
+              <div class="idno-ch-card">
+                <div class="idno-ch-silo"><p class="idno-ch-label is-purple">The siloed reality</p><p>Teams have no simple way to verify whether every energised MPAN is being billed accurately, or to calculate the exact financial impact of retrospective changes to ASC or LLFC.</p></div>
+                <div class="idno-ch-with"><p class="idno-ch-label">With EPTECH OS</p><p>Because INFINITY holds Assets, MPANs, and Billing info in one relational model, it runs continuous MPAN-to-bill completeness checks and automates retrospective delta calculations.</p><p class="idno-proof"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4.5 12.75l6 6 9-13.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Zero unbilled energised MPANs</span></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="idno-ch-item">
+            <button type="button" class="idno-ch-btn" id="ch-btn-3" aria-expanded="false" aria-controls="ch-panel-3"><span class="idno-ch-num">03</span><span class="idno-ch-title">Unlock clear financial &amp; site insights</span><svg class="idno-ch-chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="idno-ch-panel" id="ch-panel-3" role="region" aria-labelledby="ch-btn-3">
+              <div class="idno-ch-card">
+                <div class="idno-ch-silo"><p class="idno-ch-label is-purple">The siloed reality</p><p>Finance and commercial leaders struggle to see true revenue drivers or verify whether adopted sites are performing in line with initial business-case expectations.</p></div>
+                <div class="idno-ch-with"><p class="idno-ch-label">With EPTECH OS</p><p>INFINITY’s unified Revenue Analysis and i-link Datalake connect site capacity, metered volumes, DUoS margin, and tariffs, delivering real-time site-by-site performance visibility.</p><p class="idno-proof"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4.5 12.75l6 6 9-13.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Real-time site yield vs. plan</span></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="idno-ch-item">
+            <button type="button" class="idno-ch-btn" id="ch-btn-4" aria-expanded="false" aria-controls="ch-panel-4"><span class="idno-ch-num">04</span><span class="idno-ch-title">Remove manual sync &amp; operational toil</span><svg class="idno-ch-chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="idno-ch-panel" id="ch-panel-4" role="region" aria-labelledby="ch-btn-4">
+              <div class="idno-ch-card">
+                <div class="idno-ch-silo"><p class="idno-ch-label is-purple">The siloed reality</p><p>Operations teams spend hours manually synchronising data across disconnected registration, billing, UMSO, and service desk tools, creating task duplication and avoidable errors.</p></div>
+                <div class="idno-ch-with"><p class="idno-ch-label">With EPTECH OS</p><p>Single data entry in INFINITY paired with event-driven orchestration in EMIT keeps MARS, UNITY, IDNO Service Desk, and customer communications aligned automatically.</p><p class="idno-proof"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4.5 12.75l6 6 9-13.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Single entry across every team</span></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="idno-ch-item">
+            <button type="button" class="idno-ch-btn" id="ch-btn-5" aria-expanded="false" aria-controls="ch-panel-5"><span class="idno-ch-num">05</span><span class="idno-ch-title">End the regulatory change tax</span><svg class="idno-ch-chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="idno-ch-panel" id="ch-panel-5" role="region" aria-labelledby="ch-btn-5">
+              <div class="idno-ch-card">
+                <div class="idno-ch-silo"><p class="idno-ch-label is-purple">The siloed reality</p><p>Legacy software vendors treat mandatory BSC modifications, REC updates, and MHHS milestones as expensive custom change requests that inflate your cost base.</p></div>
+                <div class="idno-ch-with"><p class="idno-ch-label">With EPTECH OS</p><p>Engineered as cloud-native and scalable by design, EPTECH ensures the platform stays up to date with GB regulatory changes, so your IDNO stays compliant with zero additional upgrade fees.</p><p class="idno-proof"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4.5 12.75l6 6 9-13.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>£0 extra for regulatory updates</span></p></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 6. GETTING STARTED ============ -->
-    <section class="il-section il-grey section" data-zone="light" aria-labelledby="start-title">
+    <!-- ============ 4. START A CONVERSATION ============ -->
+    <section class="section idno-cta-section" id="conversation" data-zone="light" aria-labelledby="cta-title">
       <div class="container">
-        <div class="il-head">
-          <p class="label" data-reveal="rise">Getting started</p>
-          <h2 class="section-title" id="start-title" data-reveal="lines" data-exit>From first demo to go-live</h2>
-        </div>
-        <ol class="fd-journey" data-reveal="stagger">
-          <li><span class="coin fd-num" aria-hidden="true">1</span><h3>Book a demo</h3><p>See the software working on scenarios like yours.</p></li>
-          <li><span class="coin fd-num" aria-hidden="true">2</span><h3>Scope</h3><p>Agree what you need, the timeline and the cost.</p></li>
-          <li><span class="coin fd-num" aria-hidden="true">3</span><h3>Implement</h3><p>Set-up, data migration and testing with your team.</p></li>
-          <li><span class="coin fd-num" aria-hidden="true">4</span><h3>Go live and support</h3><p>Ongoing support as market rules change.</p></li>
-        </ol>
-        <p class="fd-timescale" data-reveal="rise">Typical timescale: <span class="fd-ph">[to be confirmed]</span></p>
-      </div>
-    </section>
-
-    <!-- ============ 7. FAQS (each answer opens when its question is clicked) ============ -->
-    <section class="il-section has-divider section" data-zone="light" aria-labelledby="faq-title">
-      <div class="container">
-        <div class="fd-faq-grid">
-          <div class="il-head">
-            <p class="label" data-reveal="rise">FAQs</p>
-            <h2 class="section-title" id="faq-title" data-reveal="lines" data-exit>Questions we’re often asked</h2>
-          </div>
-          <div class="fd-faqs" data-reveal="rise" data-delay="2">
-            <details class="fd-faq"><summary><span>Can we use one product on its own?</span><svg class="fd-faq-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M8 3v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary><div class="fd-faq-a"><p><span class="fd-ph">[Yes / No, with a line of explanation]</span></p></div></details>
-            <details class="fd-faq"><summary><span>Where is Infinity hosted?</span><svg class="fd-faq-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M8 3v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary><div class="fd-faq-a"><p>Infinity is hosted on Google Cloud. <span class="fd-ph">[Add any detail on data location or resilience.]</span></p></div></details>
-            <details class="fd-faq"><summary><span>How do your products support MHHS?</span><svg class="fd-faq-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M8 3v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary><div class="fd-faq-a"><p>EMIT includes a DIP interface for MHHS, and Unity supports half-hourly settled unmetered supplies before and after MHHS. <span class="fd-ph">[Confirm or add.]</span></p></div></details>
-            <details class="fd-faq"><summary><span>What does the BPO service cover?</span><svg class="fd-faq-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M8 3v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary><div class="fd-faq-a"><p>The scope is tailored to each client, from MPAN management to billing, reporting and a service desk.</p></div></details>
-            <details class="fd-faq"><summary><span>How long does implementation take?</span><svg class="fd-faq-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M8 3v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary><div class="fd-faq-a"><p><span class="fd-ph">[Typical timescale]</span></p></div></details>
-            <details class="fd-faq"><summary><span>How do you keep our data secure?</span><svg class="fd-faq-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M8 3v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary><div class="fd-faq-a"><p>EPTECH is certified to ISO 27001 and Cyber Essentials. <span class="fd-ph">[Add any further detail.]</span></p></div></details>
-          </div>
-        </div>
-        <hr class="il-divider">
-      </div>
-    </section>
-
-    <!-- ============ 8. GET IN TOUCH (photo card, panel centred) ============ -->
-    <section class="il-contact il-cta section" data-zone="light" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact-card" data-reveal="rise">
-          <img class="contact-photo" data-fixed-photo src="../assets/images/wwu-1-electricity-distributors.jpg" alt="" width="1600" height="1067" loading="lazy">
-          <div class="contact-panel">
-            <h2 class="contact-title" id="contact-title">See how EPTECH can run your IDNO operations</h2>
-            <p class="contact-intro">Tell us what you are working on and we will arrange a demo with the right people.</p>
-            <div class="fd-cta-actions"><a class="btn btn-primary" href="../contact/">Book a Demo <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link-chevron" href="../contact/"><span>Talk to a Consultant</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        <div class="idno-cta" data-reveal="rise">
+          <p class="label">Start a conversation</p>
+          <h2 class="section-title" id="cta-title">Most work with EPTECH starts with a conversation.</h2>
+          <p class="idno-cta-text">Whether you are scaling an established IDNO portfolio, migrating for MHHS, or launching a new distribution licence, we would welcome showing you how the connected operating system works in practice.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-walkthrough>Book a Walkthrough <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="link-chevron" type="button" data-walkthrough><span>Speak with a Specialist</span> <svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
         </div>
       </div>
     </section>
   </main>
+
+  <!-- ============ BOOK A WALKTHROUGH (popup; the form is not connected yet) ============ -->
+  <dialog class="idno-dialog" id="walkthrough" aria-labelledby="walkthrough-title">
+    <div class="idno-dialog-head">
+      <div>
+        <h2 class="idno-dialog-title" id="walkthrough-title">Book a Walkthrough</h2>
+        <p>Connect directly with our UK IDNO product specialists.</p>
+      </div>
+      <button type="button" class="idno-dialog-close" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 18 18 6M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+    <!-- Not connected yet: main.js section 14 stops it posting and says so -->
+    <form class="idno-form" data-placeholder-form>
+      <label for="wf-name">Your Name</label>
+      <input id="wf-name" name="name" type="text" autocomplete="name" required placeholder="Alex Morgan">
+      <label for="wf-email">Work Email</label>
+      <input id="wf-email" name="email" type="email" autocomplete="email" required placeholder="alex@networkoperator.co.uk">
+      <label for="wf-org">IDNO / Organisation</label>
+      <input id="wf-org" name="organisation" type="text" autocomplete="organization" required placeholder="e.g. UK Independent Networks">
+      <label for="wf-note">What would you like to explore? <span>(Optional)</span></label>
+      <textarea id="wf-note" name="note" rows="3" placeholder="e.g. INFINITY core, DUoS billing accuracy, or MHHS"></textarea>
+      <button class="btn btn-primary" type="submit">Send Request <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <p class="ct-status" role="status"></p>
+    </form>
+  </dialog>
 
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
@@ -423,8 +447,9 @@
     </div>
   </footer>
 
-  <script src="../js/hero.js?v=20261214b" defer></script>
-  <script src="../js/main.js?v=20261214b" defer></script>
+  <script src="../js/hero.js?v=20261214c" defer></script>
+  <script src="../js/idno.js?v=20261214c" defer></script>
+  <script src="../js/main.js?v=20261214c" defer></script>
 <a class="vbadge" href="../../" aria-label="Version V4. See all versions">V4 · All versions</a>
 <style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}.vbadge{transition:transform .3s ease,opacity .3s ease}.vbadge.vb-hide{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}@media (max-width:767px){.vbadge{font-size:12px;padding:6px 11px}}body:has(.mobile-menu:not([hidden])) .vbadge{opacity:0;pointer-events:none}</style>
 <script>(function(){var b=document.querySelector(".vbadge");if(!b)return;var y=window.scrollY,t=false;window.addEventListener("scroll",function(){if(t)return;t=true;requestAnimationFrame(function(){var n=window.scrollY,end=window.innerHeight+n>=document.documentElement.scrollHeight-120;b.classList.toggle("vb-hide",(n>y+2&&n>120)||end);if(Math.abs(n-y)>2)y=n;t=false;});},{passive:true});})();</script>

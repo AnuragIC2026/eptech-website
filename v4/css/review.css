@@ -47,10 +47,10 @@ html[data-font="b"][data-space="spacious"],
 html[data-font="c"][data-space="spacious"] { --display-adjust: 0.5; }
 
 /* Headings and other large display text */
-html:is([data-font="b"], [data-font="c"]) :is(h1, h2, h3, .insight-title, .about-stat-value, .co2-steps div > b, .ways-names, .il-story p, .fd-soon b, .fd-quote blockquote, .fd-faq summary, .o1-btn, .m-list a, .m-heading, .m-overlap span) {
+html:is([data-font="b"], [data-font="c"]) :is(h1, h2, h3, .insight-title, .about-stat-value, .co2-steps div > b, .ways-names, .il-story p, .fd-soon b, .fd-quote blockquote, .fd-faq summary, .o1-btn, .m-list a, .m-heading, .m-overlap span, .idno-kpi-value, .idno-ch-title) {
   font-size-adjust: var(--display-adjust);
 }
-html:is([data-font="b"], [data-font="c"]) :is(h1, h2, h3, .insight-title, .about-stat-value, .co2-steps div > b, .ways-names, .il-story p, .fd-soon b, .fd-quote blockquote, .fd-faq summary, .o1-btn) {
+html:is([data-font="b"], [data-font="c"]) :is(h1, h2, h3, .insight-title, .about-stat-value, .co2-steps div > b, .ways-names, .il-story p, .fd-soon b, .fd-quote blockquote, .fd-faq summary, .o1-btn, .idno-kpi-value, .idno-ch-title) {
   font-weight: 300;
 }
 html:is([data-font="b"], [data-font="c"]) h3 { letter-spacing: -0.01em; }
