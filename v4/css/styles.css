@@ -580,6 +580,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   display: flex; align-items: center; justify-content: center; text-align: center;
   font: 400 20px/1.15 var(--font-display); color: var(--coral-deep);
 }
+@media (max-width: 359px) {   /* small phones: keep the three labels apart */
+  .m-label { font-size: 12px; }
+  .m-overlap span { font-size: 17px; }
+}
 /* Once, when it comes into view: the red circle, then the grey one over it (the lens
    with it), then the words, about 0.6 s each; then it stays */
 .m-overlap span { animation: m-words var(--dur) var(--ease-out) 1 both; }
@@ -600,7 +604,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* Illustration: route to market (Market Entry) — numbered coins along the route */
 .viz-route { width: min(460px, 96%); display: grid; gap: 22px; }
-.route-head { display: flex; justify-content: space-between; align-items: center; }
 .viz-caps { font: 700 var(--fs-small)/1 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted-grey); }
 .route { position: relative; }
 .route-track { position: absolute; left: 10%; right: 10%; top: 11px; height: 2px; border-radius: 2px; background: rgba(44, 40, 38, 0.12); }
@@ -634,7 +637,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .flow-hub { --coin: clamp(32px, 10cqi, 44px) !important; position: absolute; left: 31%; top: 50%; transform: translate(-50%, -50%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 0 0 4px var(--white), 0 2px 8px rgba(20, 16, 14, 0.16) !important; }
 .flow-halo { fill: rgba(199, 62, 60, 0.1); transform-box: fill-box; transform-origin: center; animation: hub-halo 3.6s ease-in-out infinite; }
 .flow-src { position: absolute; left: 8.6%; top: 50%; width: 12px; height: 12px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--coral-deep); box-shadow: 0 0 0 4px var(--white), 0 1px 3px rgba(20, 16, 14, 0.2); }
-.route-title { text-transform: none; letter-spacing: 0.02em; }   /* client asked for the exact casing "Route to Market" */
 @keyframes hub-halo { 0%, 100% { transform: scale(0.92); opacity: 0.8; } 50% { transform: scale(1.08); opacity: 1; } }
 
 /* Illustration: operations list (Supplier Software) — a frosted card, a coin per process */
