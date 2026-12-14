@@ -109,7 +109,6 @@
         sys.forEach(function (s, i) { s.x = W * (0.125 + i * 0.25); s.y = H * 0.8; });
         cds.forEach(function (c, i) { c.x = W * (0.2 + i * 0.3); c.y = H * 0.945; });
         S.sysLabel = [W / 2, H * 0.695];
-        S.panel = { x: 0, y: H * 0.655, w: W, h: H * 0.235 };
       } else {
         S.k = 1; S.fs = 13;
         fitMap(W * 0.04, H * 0.06, W * 0.26, H * 0.88);
@@ -119,26 +118,19 @@
         var gap = Math.min(110, W * 0.1);
         cds.forEach(function (c, i) { c.x = W * 0.52 + (i - 1) * gap; c.y = S.cy + S.ch + 64; });
         S.sysLabel = [sys[0].x, sys[0].y - 38];
-        var pw = Math.min(220, W * 0.2);
-        S.panel = { x: sys[0].x - pw / 2, y: S.sysLabel[1] - 24, w: pw, h: sys[3].y + 44 - (S.sysLabel[1] - 24) };
       }
     }
 
-    /* Industry systems sit on their own dark panel (client's v1.4 checklist) */
-    function drawPanel() {
-      var p = S.panel;
-      ctx.fillStyle = '#141212'; rr(ctx, p.x, p.y, p.w, p.h, 16); ctx.fill();
-      var g = ctx.createRadialGradient(p.x + p.w, p.y, 0, p.x + p.w, p.y, Math.max(p.w, p.h) * 0.9);
-      g.addColorStop(0, 'rgba(' + CORAL + ',0.22)'); g.addColorStop(1, 'rgba(' + CORAL + ',0)');
-      ctx.fillStyle = g; rr(ctx, p.x, p.y, p.w, p.h, 16); ctx.fill();
-    }
+    /* V4 (14 Dec 2026): Industry systems are light pills under a small grey label,
+       with no dark panel behind them (Anurag's choice; V3 keeps the dark panel from
+       the client's v1.4 checklist). */
 
-    /* Under each system, its message type turns from grey to white when a message lands (it stays in place) */
+    /* Under each system, its message type turns from grey to coral when a message lands (it stays in place) */
     function drawSub(s) {
       var e = ease(Math.min(1, s.tick));
       ctx.font = '500 ' + Math.round((S.compact ? 9.5 : 11.5)) + 'px ' + FONT;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillStyle = 'rgba(255,255,255,' + (0.45 + 0.55 * e).toFixed(3) + ')';
+      ctx.fillStyle = 'rgb(' + Math.round(107 + 92 * e) + ',' + Math.round(98 - 36 * e) + ',' + Math.round(95 - 35 * e) + ')';   /* muted grey to coral */
       ctx.fillText(s.sub, s.x, s.y + s.h / 2 + (S.compact ? 11 : 14));
       ctx.textAlign = 'left';
     }
@@ -270,13 +262,12 @@
       if (!S.compact) cds.forEach(function (c) { ctx.beginPath(); ctx.moveTo(S.cx + S.cw / 2, S.cy + S.ch); ctx.lineTo(c.x, c.y - 14); ctx.stroke(); });
       ctx.setLineDash([]);
 
-      drawPanel();
       drawDots(dt);
       drawPackets(t);
       drawCard(); flash = decay(flash, dt, 900);
-      smallCaps('Industry systems', S.sysLabel[0], S.sysLabel[1], 'center', '#BDB3AF');
+      smallCaps('Industry systems', S.sysLabel[0], S.sysLabel[1], 'center', MUTED);
       sys.forEach(function (s) {
-        var b = pill(s.x, s.y, s.n, { glow: s.glow, dark: true }); s.w = b.w; s.h = b.h; s.glow = decay(s.glow, dt, 1600);
+        var b = pill(s.x, s.y, s.n, { glow: s.glow }); s.w = b.w; s.h = b.h; s.glow = decay(s.glow, dt, 1600);
         /* the message type brightens over 0.5 s, holds, then fades back to grey */
         if (s.ticking) { s.tick += dt / 500; if (s.tick >= 1) { s.ticking = false; s.hold = 1; } }
         else if (s.hold > 0) { s.hold = decay(s.hold, dt, 1800); s.tick = s.hold; }
