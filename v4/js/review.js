@@ -4,7 +4,7 @@
    <head> (not deferred) so the chosen option is set before the
    page first paints.
 
-   The choice lives in the link (?font=b&spacing=stripe), so the
+   The choice lives in the link (?font=b&spacing=spacious), so the
    client can send the link back, and in sessionStorage, so it
    stays the same while they move between V4 pages.
    Styles: css/review.css. Remove both once a choice is made.
@@ -18,8 +18,8 @@
     c: { name: 'Inter', long: 'Inter', note: 'Inter for everything, with light headings. Free.' }
   };
   var SPACES = {
-    current: { name: 'Current', note: 'Heading sizes and spacing as the site is today.' },
-    stripe: { name: 'Stripe style', note: 'Smaller headings with more room around each section, like stripe.com.' }
+    current: { name: 'Current', pill: 'Current spacing', note: 'Heading sizes and spacing as the site is today.' },
+    spacious: { name: 'Spacious', pill: 'Spacious', note: 'Smaller headings with more room around each section.' }
   };
   var KEY = 'eptech-review';
   var root = document.documentElement;
@@ -33,6 +33,7 @@
   var font = String(params.get('font') || saved.font || 'a').toLowerCase();
   var space = String(params.get('spacing') || saved.spacing || 'current').toLowerCase();
   if (!FONTS[font]) font = 'a';
+  if (space === 'stripe') space = 'spacious';   /* links shared before the rename */
   if (!SPACES[space]) space = 'current';
   var minimized = typeof saved.min === 'boolean' ? saved.min : window.matchMedia('(max-width: 767px)').matches;
 
@@ -51,7 +52,7 @@
     } catch (e) { /* old browser: the panel still works */ }
   }
   function choiceText() {
-    return 'Font ' + font.toUpperCase() + ' (' + FONTS[font].long + '), ' + SPACES[space].name + ' spacing';
+    return 'Font ' + font.toUpperCase() + ' (' + FONTS[font].long + '), ' + SPACES[space].pill;
   }
   /* Headings are split into lines for their animation, and the Insights titles are
      measured: tell main.js to measure again once the new font has loaded */
@@ -110,7 +111,7 @@
       panel.querySelectorAll('[data-space]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-space') === space ? 'true' : 'false'); });
       panel.querySelector('[data-note="font"]').textContent = FONTS[font].note;
       panel.querySelector('[data-note="space"]').textContent = SPACES[space].note;
-      panel.querySelector('.rv-long').textContent = 'Font ' + font.toUpperCase() + ' · ' + SPACES[space].name + ' spacing';
+      panel.querySelector('.rv-long').textContent = 'Font ' + font.toUpperCase() + ' · ' + SPACES[space].pill;
       panel.querySelector('.rv-short').textContent = font.toUpperCase() + ' · ' + SPACES[space].name;
       panel.classList.toggle('is-min', minimized);
       pill.setAttribute('aria-expanded', minimized ? 'false' : 'true');
