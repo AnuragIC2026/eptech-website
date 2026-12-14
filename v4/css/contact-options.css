@@ -31,7 +31,7 @@
 }
 .co-mail .coin { --coin: 36px; }
 .co-mail:hover { color: var(--coral-deep); box-shadow: 0 0 0 1px rgba(199, 62, 60, 0.4), 0 8px 18px -8px rgba(20, 16, 14, 0.18); }
-.co-mail small { display: block; margin-bottom: 3px; font: 700 11px/1 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-grey); }
+.co-mail small { display: block; margin-bottom: 3px; font: 700 var(--fs-small)/1 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-grey); }
 .co-mail.is-dark { color: var(--white); background: rgba(255, 255, 255, 0.08); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16); }
 .co-mail.is-dark .coin { --fill: rgba(255, 255, 255, 0.12); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18); }
 .co-mail.is-dark:hover { color: var(--white); background: rgba(255, 255, 255, 0.14); }
