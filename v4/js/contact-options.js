@@ -1,9 +1,8 @@
 /* =========================================================
    EPTECH website V4: "Start with a conversation" options.
    Each option plays its small build once, when it comes into view:
-   the map lines draw in (option 1), the steps fill in (option 2),
-   the tiles rise (option 3). With reduced motion everything is
-   shown at once.
+   the map lines draw in (option 1) and the steps fill in (option 2).
+   With reduced motion everything is shown at once.
    ========================================================= */
 (function () {
   'use strict';
