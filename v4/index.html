@@ -22,6 +22,7 @@
   <link rel="preload" href="assets/fonts/albert-sans-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/ways-options.css">
+  <link rel="stylesheet" href="css/contact-options.css">
 
   <script>
     /* Motion setup runs before first paint so revealed content never flashes. */
@@ -528,18 +529,67 @@
     </section>
 
     <!-- ============ 6. CONTACT ============ -->
-    <section class="contact section" data-zone="light" aria-labelledby="contact-title">
+    <section class="section co" data-zone="light" aria-labelledby="co1-title">
       <div class="container">
-        <!-- A wide photo with a frosted panel at the bottom left (the panel sits inside the photo at every size) -->
-        <div class="contact-card" data-reveal="rise">
-          <img class="contact-photo" src="assets/images/cta-water.jpg" alt="" width="1024" height="470" loading="lazy">
-          <div class="contact-panel">
-            <h2 class="contact-title" id="contact-title" data-reveal="lines" data-exit>Start with a conversation.</h2>
-            <p class="contact-intro" data-reveal="rise" data-delay="2">Tell us what you are working on and a consultant will arrange a first meeting.</p>
-            <div data-reveal="rise" data-delay="3">
-              <a class="btn btn-primary" href="contact/">Contact Us</a>
+        <p class="co-tag"><span>Option 1</span>Map panel</p>
+        <div class="co1" data-co-anim data-reveal="rise">
+          <div class="co1-copy">
+            <p class="co-label">Contact</p>
+            <h2 class="co1-title" id="co1-title">Start with a conversation.</h2>
+            <p class="co1-intro">Tell us what you are working on and a consultant will arrange a first meeting.</p>
+            <div class="co1-actions">
+              <a class="btn btn-primary" href="contact/">Contact Us <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="co-mail is-dark" href="mailto:contact@ep-techsolutions.com"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14v9H3zM3.5 6l6.5 5 6.5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>contact@ep-techsolutions.com</span></a>
             </div>
           </div>
+          <div class="co1-map" aria-hidden="true">
+            <div class="co1-dots"></div>
+            <svg class="co1-lines" viewBox="0 0 100 171.43" preserveAspectRatio="none"><path pathLength="100" style="--i:0" d="M80.0 137.1 Q55.0 95.7 42.0 109.7"/><path pathLength="100" style="--i:1" d="M61.0 123.4 Q45.5 95.7 42.0 109.7"/><path pathLength="100" style="--i:2" d="M45.0 133.7 Q37.5 95.7 42.0 109.7"/><path pathLength="100" style="--i:3" d="M60.0 73.7 Q45.0 59.7 42.0 109.7"/><path pathLength="100" style="--i:4" d="M34.0 61.7 Q46.0 47.7 42.0 109.7"/></svg>
+            <span class="co1-pt" style="--x:80%;--y:80%;--i:0"></span><span class="co1-pt" style="--x:61%;--y:72%;--i:1"></span><span class="co1-pt" style="--x:45%;--y:78%;--i:2"></span><span class="co1-pt" style="--x:60%;--y:43%;--i:3"></span><span class="co1-pt" style="--x:34%;--y:36%;--i:4"></span>
+            <span class="co1-hub" style="--x:42%;--y:64%"><span class="co1-halo"></span></span>
+            <span class="gtag co1-hubtag" style="--x:42%;--y:64%"><span class="gpill">EPTECH · St Asaph</span><span class="coin"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17.5s5-4.6 5-8.6a5 5 0 0 0-10 0c0 4 5 8.6 5 8.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="8.8" r="1.8" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section co" data-zone="light" aria-labelledby="co2-title">
+      <div class="container">
+        <p class="co-tag"><span>Option 2</span>First conversation steps</p>
+        <div class="co2">
+          <div class="co2-copy" data-reveal="rise">
+            <p class="co-label">Contact</p>
+            <h2 class="co2-title" id="co2-title">Start with a conversation.</h2>
+            <p class="co2-intro">Tell us what you are working on and a consultant will arrange a first meeting.</p>
+            <a class="btn btn-primary" href="contact/">Contact Us <svg class="btn-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6h21M17 1.5 22 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="co2-mails">
+              <li><a class="co-mail" href="mailto:contact@ep-techsolutions.com"><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14v9H3zM3.5 6l6.5 5 6.5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><small>General enquiries</small>contact@ep-techsolutions.com</span></a></li>
+              <li><a class="co-mail" href="mailto:sales@ep-techsolutions.com"><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h14v8H3zM7.5 7.5v-2a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2M3 11h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><small>Sales</small>sales@ep-techsolutions.com</span></a></li>
+            </ul>
+          </div>
+          <div class="co2-stage" data-co-anim data-reveal="rise" data-delay="1">
+            <div class="co2-card">
+              <p class="co2-head"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5.5h12v11H4zM4 8.5h12M7.5 3.5v3M12.5 3.5v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>How a first conversation works</p>
+              <ol class="co2-steps"><li style="--i:0"><span class="coin">1</span><div><b>Tell us what you’re working on</b><span>Market entry, a compliance question or day-to-day operations. Start with the challenge in front of you.</span></div></li><li style="--i:1"><span class="coin">2</span><div><b>Meet a consultant</b><span>A first meeting to understand your goals, constraints and timescales.</span></div></li><li style="--i:2"><span class="coin">3</span><div><b>Agree the right next step</b><span>A deeper consultancy assignment, an EPTECH technology project, or both.</span></div></li></ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section co co3-wrap" data-zone="light" aria-labelledby="co3-title">
+      <div class="container">
+        <p class="co-tag"><span>Option 3</span>Big type with contact tiles</p>
+        <div class="co3" data-co-anim>
+          <p class="co-label">Contact</p>
+          <h2 class="co3-title" id="co3-title">Start with a <span>conversation.</span></h2>
+          <p class="co3-intro">Tell us what you are working on and a consultant will arrange a first meeting.</p>
+          <ul class="co3-tiles">
+            <li style="--i:0"><a class="co3-tile is-primary" href="contact/"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4.5h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Talk to a Consultant</b><span>Arrange a first meeting</span><span class="co3-go coin" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+            <li style="--i:1"><a class="co3-tile" href="mailto:contact@ep-techsolutions.com"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14v9H3zM3.5 6l6.5 5 6.5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>General enquiries</b><span>contact@<wbr>ep-techsolutions.com</span><span class="co3-go coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+            <li style="--i:2"><a class="co3-tile" href="mailto:sales@ep-techsolutions.com"><span class="coin" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h14v8H3zM7.5 7.5v-2a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2M3 11h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Sales</b><span>sales@<wbr>ep-techsolutions.com</span><span class="co3-go coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 13.5 13.5 6.5M8 6.5h5.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          </ul>
+          <p class="co3-addr"><span class="coin is-glass" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17.5s5-4.6 5-8.6a5 5 0 0 0-10 0c0 4 5 8.6 5 8.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="8.8" r="1.8" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span>84b Bowen Court, St Asaph Business Park, St Asaph LL17 0JE</p>
         </div>
       </div>
     </section>
@@ -610,6 +660,7 @@
   <script src="js/hero.js" defer></script>
   <script src="js/services.js" defer></script>
   <script src="js/ways-options.js" defer></script>
+  <script src="js/contact-options.js" defer></script>
   <script src="js/main.js" defer></script>
 <a class="vbadge" href="../" aria-label="Version V4. See all versions">V4 · All versions</a>
 <style>.vbadge{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9999;padding:7px 12px;border-radius:999px;background:rgba(20,18,17,.82);color:#fff!important;font:600 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;text-decoration:none!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}.vbadge:hover{background:rgba(20,18,17,.95)}.vbadge{transition:transform .3s ease,opacity .3s ease}.vbadge.vb-hide{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}@media (max-width:767px){.vbadge{font-size:12px;padding:6px 11px}}body:has(.mobile-menu:not([hidden])) .vbadge{opacity:0;pointer-events:none}</style>
