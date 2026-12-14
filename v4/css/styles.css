@@ -790,8 +790,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* =========================================================
    INSIGHTS
    ========================================================= */
-/* A carousel: each card is a tall photo with a white panel inset at the bottom (after Razorpay),
-   holding the title and a static "Read more" (client's v1.4 checklist: no excerpt, nothing opens on hover).
+/* V4: V1's cards in a carousel. Each card is a photo, then the category, the title and a "Read more" link
+   underneath (no panel over the photo). Nothing opens on hover.
    The track scrolls sideways and snaps to each card; 20px (40px on desktop) of the next card always shows as a cue.
    Card gaps follow the user's rule: 20px on phones, 30px on desktop */
 .insights-actions { display: flex; align-items: center; gap: 16px; }
@@ -810,19 +810,20 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none;
 }
 .insights-grid::-webkit-scrollbar { display: none; }
-.insight-card { position: relative; display: block; isolation: isolate; overflow: hidden; scroll-snap-align: start; border-radius: var(--radius-card); color: var(--charcoal); text-decoration: none; background: var(--surface); }
-.insight-card:focus-visible { outline-offset: -3px; }   /* the track clips anything outside the card */
-.insight-media { display: block; aspect-ratio: 4 / 5; }
+.insight-card { position: relative; display: flex; flex-direction: column; gap: 16px; scroll-snap-align: start; color: var(--charcoal); text-decoration: none; }
+.insight-card:focus-visible { outline-offset: -3px; border-radius: var(--radius-image); }   /* the track clips anything outside the card */
+.insight-media { display: block; aspect-ratio: 3 / 2; border-radius: var(--radius-image); overflow: hidden; background: var(--surface); }
 .insight-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
-.insight-card:hover .insight-media img { transform: scale(1.04); }
-.insight-panel {
-  position: absolute; left: 14px; right: 14px; bottom: 14px; display: flex; flex-direction: column; align-items: flex-start;
-  padding: var(--card-pad); border-radius: 16px; background: var(--white);
-  box-shadow: 0 12px 30px rgba(13, 12, 12, 0.14);
+.insight-card:hover .insight-media img { transform: scale(1.05); }
+.insight-body { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.insight-kind { font: 700 var(--fs-small)/1.4 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--coral-deep); }
+/* main.js sets every title to the height of the longest one, so the "Read more" links line up */
+.insight-title {
+  display: block; min-height: var(--insight-title-h, 0px); font: 400 var(--fs-h3)/1.25 var(--font-display); color: var(--charcoal); text-wrap: balance;
+  text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1px; text-underline-offset: 5px; transition: text-decoration-color 0.2s ease;
 }
-/* main.js sets every title area to the height of the longest title; the text sits at the bottom, so the panels line up */
-.insight-title { display: flex; align-items: flex-end; min-height: var(--insight-title-h, 0px); font: 400 var(--fs-h3)/1.25 var(--font-display); color: var(--charcoal); text-wrap: balance; }
-.insight-read { min-height: 0; margin-top: var(--card-gap); padding: 0; color: var(--charcoal); }   /* always shown; turns red with the card on hover */
+.insight-card:hover .insight-title { text-decoration-color: currentColor; }
+.insight-read { min-height: 0; padding: 0; color: var(--charcoal); }   /* always shown; turns red with the card on hover */
 .insight-card:hover .insight-read { color: var(--coral-deep); }
 .insight-card:hover .insight-read svg { transform: translateX(3px); }
 
@@ -831,10 +832,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 @media (min-width: 1024px) {
   .insights-grid { --ins-gap: 30px; --ins-peek: 40px; grid-auto-columns: calc((100% - 3 * var(--ins-gap) - var(--ins-peek)) / 3); }
-}
-@media (min-width: 1280px) {
-  .insight-media { aspect-ratio: 12 / 13; }
-  .insight-panel { left: 20px; right: 20px; bottom: 20px; }
 }
 
 /* =========================================================
