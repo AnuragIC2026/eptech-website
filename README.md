@@ -8,11 +8,12 @@ Preview site for the EPTECH (ep-techsolutions.com) website redesign, hosted on G
 
 - Every version lives in its own folder: `v1/`, `v2/`, `v3/` and so on.
 - A saved version is never edited again. Changes go into a new folder.
-- V1, V2 and V3 are frozen until the end of the project. All new work goes into V4.
+- V1, V2 and V3 are frozen until the end of the project. V4 has been frozen since 24 Dec 2026. All new work goes into V5.
 - The root `index.html` lists every version, newest first, with a preview image from `previews/`.
 
 | Version | Date | What it is | Link |
 |---|---|---|---|
+| V5 | 29 Dec 2026 | EPTECH colours site-wide, IDNO Market Entry and Advisory Services pages, drawn illustrations | `/v5/` |
 | V4 | 14 Dec 2026 | V3 with the new top menu | `/v4/` |
 | V3 | 29 Nov 2026 | Full five-page site | `/v3/` |
 | V2 | 28 Oct 2026 | Homepage with reworked sections | `/v2/` |
